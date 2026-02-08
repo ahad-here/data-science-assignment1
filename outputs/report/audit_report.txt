@@ -1,0 +1,2 @@
+PDF generation failed. See markdown reports for content.
+Error: TTF Font file not found: DejaVuSansCondensed.ttf

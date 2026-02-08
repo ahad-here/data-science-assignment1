@@ -1,0 +1,25 @@
+============================================================
+REPORT GENERATION SUMMARY
+============================================================
+
+Generated on: February 08, 2026
+
+Available Reports:
+----------------------------------------
+1. PDF Audit Report: FAILED TO GENERATE
+
+2. Markdown Reports:
+   - Technical Report: technical_report.md
+   - Executive Report: executive_summary.md
+   - Public Report: public_report.md
+
+============================================================
+Report Contents:
+----------------------------------------
+- Total Estimated Surcharge Revenue: $81,124,509
+- Trip Volume Change: -15.3% change in trips entering congestion zone
+- Traffic Speed Change: -0.6% change in average speed
+- Tip Impact: Limited evidence of crowding out effect on tips
+- Surcharge Compliance Rate: 87.8%
+
+============================================================

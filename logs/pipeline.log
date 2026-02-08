@@ -1,0 +1,962 @@
+2026-02-07 01:20:57,674 - INFO - ============================================================
+2026-02-07 01:20:57,675 - INFO - NYC CONGESTION PRICING AUDIT - SIMPLIFIED
+2026-02-07 01:20:57,676 - INFO - Start Time: 2026-02-07 01:20:57
+2026-02-07 01:20:57,676 - INFO - ============================================================
+2026-02-07 01:20:57,676 - INFO - ============================================================
+2026-02-07 01:20:57,677 - INFO - STEP 1: DATA SCRAPING
+2026-02-07 01:20:57,677 - INFO - ============================================================
+2026-02-07 01:20:57,678 - INFO - Test mode: Skipping actual data scraping
+2026-02-07 01:20:57,678 - INFO - Using existing data if available
+2026-02-07 01:20:57,679 - INFO - SCRAPING        PASS
+2026-02-07 01:20:57,680 - INFO - ============================================================
+2026-02-07 01:20:57,680 - INFO - STEP 2: ETL PROCESSING
+2026-02-07 01:20:57,680 - INFO - ============================================================
+2026-02-07 01:21:00,896 - INFO - Running in test mode - processing small sample
+2026-02-07 01:21:00,896 - INFO - Processing yellow 2024-01 (SAFE MODE)
+2026-02-07 01:21:01,501 - INFO - Loaded yellow_2024_01.parquet: 2964624 rows, 19 columns
+2026-02-07 01:21:01,502 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:01,828 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:01,829 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:01,829 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:01,830 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:01,890 - INFO - Filtered 11 ghost trips
+2026-02-07 01:21:01,954 - INFO - Processed yellow 2024-01: 989 clean rows
+2026-02-07 01:21:01,954 - INFO - Processing yellow 2024-02 (SAFE MODE)
+2026-02-07 01:21:02,475 - INFO - Loaded yellow_2024_02.parquet: 3007526 rows, 19 columns
+2026-02-07 01:21:02,476 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:02,805 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:02,805 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:02,806 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:02,806 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:02,834 - INFO - Filtered 29 ghost trips
+2026-02-07 01:21:02,856 - INFO - Processed yellow 2024-02: 971 clean rows
+2026-02-07 01:21:02,857 - INFO - Processing yellow 2024-03 (SAFE MODE)
+2026-02-07 01:21:03,394 - INFO - Loaded yellow_2024_03.parquet: 3582628 rows, 19 columns
+2026-02-07 01:21:03,395 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:03,737 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:03,737 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:03,737 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:03,738 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:03,766 - INFO - Filtered 30 ghost trips
+2026-02-07 01:21:03,790 - INFO - Processed yellow 2024-03: 970 clean rows
+2026-02-07 01:21:03,791 - INFO - Processing yellow 2024-04 (SAFE MODE)
+2026-02-07 01:21:04,298 - INFO - Loaded yellow_2024_04.parquet: 3514289 rows, 19 columns
+2026-02-07 01:21:04,298 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:04,626 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:04,627 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:04,627 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:04,628 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:04,644 - INFO - Filtered 10 ghost trips
+2026-02-07 01:21:04,660 - INFO - Processed yellow 2024-04: 990 clean rows
+2026-02-07 01:21:04,661 - INFO - Processing yellow 2024-05 (SAFE MODE)
+2026-02-07 01:21:05,204 - INFO - Loaded yellow_2024_05.parquet: 3723833 rows, 19 columns
+2026-02-07 01:21:05,204 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:05,562 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:05,563 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:05,563 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:05,564 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:05,590 - INFO - Filtered 9 ghost trips
+2026-02-07 01:21:05,612 - INFO - Processed yellow 2024-05: 991 clean rows
+2026-02-07 01:21:05,612 - INFO - Processing yellow 2024-06 (SAFE MODE)
+2026-02-07 01:21:06,104 - INFO - Loaded yellow_2024_06.parquet: 3539193 rows, 19 columns
+2026-02-07 01:21:06,104 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:06,433 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:06,434 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:06,434 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:06,435 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:06,453 - INFO - Filtered 18 ghost trips
+2026-02-07 01:21:06,468 - INFO - Processed yellow 2024-06: 982 clean rows
+2026-02-07 01:21:06,468 - INFO - Processing yellow 2024-07 (SAFE MODE)
+2026-02-07 01:21:06,902 - INFO - Loaded yellow_2024_07.parquet: 3076903 rows, 19 columns
+2026-02-07 01:21:06,903 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:07,146 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:07,146 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:07,146 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:07,147 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:07,170 - INFO - Filtered 15 ghost trips
+2026-02-07 01:21:07,190 - INFO - Processed yellow 2024-07: 985 clean rows
+2026-02-07 01:21:07,191 - INFO - Processing yellow 2024-08 (SAFE MODE)
+2026-02-07 01:21:07,627 - INFO - Loaded yellow_2024_08.parquet: 2979183 rows, 19 columns
+2026-02-07 01:21:07,627 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:07,842 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:07,842 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:07,842 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:07,843 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:07,864 - INFO - Filtered 21 ghost trips
+2026-02-07 01:21:07,888 - INFO - Processed yellow 2024-08: 979 clean rows
+2026-02-07 01:21:07,889 - INFO - Processing yellow 2024-09 (SAFE MODE)
+2026-02-07 01:21:08,423 - INFO - Loaded yellow_2024_09.parquet: 3633030 rows, 19 columns
+2026-02-07 01:21:08,423 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:08,817 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:08,817 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:08,818 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:08,818 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:08,844 - INFO - Filtered 17 ghost trips
+2026-02-07 01:21:08,868 - INFO - Processed yellow 2024-09: 983 clean rows
+2026-02-07 01:21:08,869 - INFO - Processing yellow 2024-10 (SAFE MODE)
+2026-02-07 01:21:09,398 - INFO - Loaded yellow_2024_10.parquet: 3833771 rows, 19 columns
+2026-02-07 01:21:09,399 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:09,815 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:09,816 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:09,816 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:09,817 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:09,843 - INFO - Filtered 23 ghost trips
+2026-02-07 01:21:09,866 - INFO - Processed yellow 2024-10: 977 clean rows
+2026-02-07 01:21:09,867 - INFO - Processing yellow 2024-11 (SAFE MODE)
+2026-02-07 01:21:10,367 - INFO - Loaded yellow_2024_11.parquet: 3646369 rows, 19 columns
+2026-02-07 01:21:10,367 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:10,688 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:10,689 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:10,689 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:10,689 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:10,718 - INFO - Filtered 23 ghost trips
+2026-02-07 01:21:10,738 - INFO - Processed yellow 2024-11: 977 clean rows
+2026-02-07 01:21:10,739 - INFO - Processing yellow 2024-12 (SAFE MODE)
+2026-02-07 01:21:11,242 - INFO - Loaded yellow_2024_12.parquet: 3668371 rows, 19 columns
+2026-02-07 01:21:11,243 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:11,613 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:11,614 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:11,614 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:21:11,615 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:11,634 - INFO - Filtered 11 ghost trips
+2026-02-07 01:21:11,650 - INFO - Processed yellow 2024-12: 989 clean rows
+2026-02-07 01:21:11,650 - INFO - Processing yellow 2025-01 (SAFE MODE)
+2026-02-07 01:21:12,112 - INFO - Loaded yellow_2025_01.parquet: 3475226 rows, 20 columns
+2026-02-07 01:21:12,112 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:12,436 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:12,436 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:12,437 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:12,438 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:12,459 - INFO - Filtered 30 ghost trips
+2026-02-07 01:21:12,480 - INFO - Processed yellow 2025-01: 970 clean rows
+2026-02-07 01:21:12,481 - INFO - Processing yellow 2025-02 (SAFE MODE)
+2026-02-07 01:21:12,970 - INFO - Loaded yellow_2025_02.parquet: 3577543 rows, 20 columns
+2026-02-07 01:21:12,971 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:13,336 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:13,337 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:13,337 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:13,338 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:13,360 - INFO - Filtered 24 ghost trips
+2026-02-07 01:21:13,385 - INFO - Processed yellow 2025-02: 976 clean rows
+2026-02-07 01:21:13,386 - INFO - Processing yellow 2025-03 (SAFE MODE)
+2026-02-07 01:21:14,013 - INFO - Loaded yellow_2025_03.parquet: 4145257 rows, 20 columns
+2026-02-07 01:21:14,013 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:14,450 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:14,450 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:14,451 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:14,451 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:14,471 - INFO - Filtered 28 ghost trips
+2026-02-07 01:21:14,490 - INFO - Processed yellow 2025-03: 972 clean rows
+2026-02-07 01:21:14,491 - INFO - Processing yellow 2025-04 (SAFE MODE)
+2026-02-07 01:21:15,014 - INFO - Loaded yellow_2025_04.parquet: 3970553 rows, 20 columns
+2026-02-07 01:21:15,015 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:15,445 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:15,446 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:15,446 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:15,447 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:15,479 - INFO - Filtered 16 ghost trips
+2026-02-07 01:21:15,503 - INFO - Processed yellow 2025-04: 984 clean rows
+2026-02-07 01:21:15,504 - INFO - Processing yellow 2025-05 (SAFE MODE)
+2026-02-07 01:21:16,125 - INFO - Loaded yellow_2025_05.parquet: 4591845 rows, 20 columns
+2026-02-07 01:21:16,125 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:16,534 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:16,535 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:16,535 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:16,536 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:16,555 - INFO - Filtered 28 ghost trips
+2026-02-07 01:21:16,575 - INFO - Processed yellow 2025-05: 972 clean rows
+2026-02-07 01:21:16,576 - INFO - Processing yellow 2025-06 (SAFE MODE)
+2026-02-07 01:21:17,100 - INFO - Loaded yellow_2025_06.parquet: 4322960 rows, 20 columns
+2026-02-07 01:21:17,100 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:17,530 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:17,531 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:17,531 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:17,532 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:17,560 - INFO - Filtered 41 ghost trips
+2026-02-07 01:21:17,580 - INFO - Processed yellow 2025-06: 959 clean rows
+2026-02-07 01:21:17,581 - INFO - Processing yellow 2025-07 (SAFE MODE)
+2026-02-07 01:21:18,110 - INFO - Loaded yellow_2025_07.parquet: 3898963 rows, 20 columns
+2026-02-07 01:21:18,111 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:18,442 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:18,443 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:18,443 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:18,444 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:18,461 - INFO - Filtered 39 ghost trips
+2026-02-07 01:21:18,480 - INFO - Processed yellow 2025-07: 961 clean rows
+2026-02-07 01:21:18,480 - INFO - Processing yellow 2025-08 (SAFE MODE)
+2026-02-07 01:21:18,995 - INFO - Loaded yellow_2025_08.parquet: 3574091 rows, 20 columns
+2026-02-07 01:21:18,995 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:19,263 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:19,263 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:19,264 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:19,265 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:19,279 - INFO - Filtered 23 ghost trips
+2026-02-07 01:21:19,302 - INFO - Processed yellow 2025-08: 977 clean rows
+2026-02-07 01:21:19,303 - INFO - Processing yellow 2025-09 (SAFE MODE)
+2026-02-07 01:21:19,867 - INFO - Loaded yellow_2025_09.parquet: 4251015 rows, 20 columns
+2026-02-07 01:21:19,868 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:20,249 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:20,249 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:20,250 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:20,251 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:20,266 - INFO - Filtered 46 ghost trips
+2026-02-07 01:21:20,288 - INFO - Processed yellow 2025-09: 954 clean rows
+2026-02-07 01:21:20,289 - INFO - Processing yellow 2025-10 (SAFE MODE)
+2026-02-07 01:21:20,845 - INFO - Loaded yellow_2025_10.parquet: 4428699 rows, 20 columns
+2026-02-07 01:21:20,846 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:21,239 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:21,239 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:21,240 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:21,241 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:21,262 - INFO - Filtered 27 ghost trips
+2026-02-07 01:21:21,285 - INFO - Processed yellow 2025-10: 973 clean rows
+2026-02-07 01:21:21,286 - INFO - Processing yellow 2025-11 (SAFE MODE)
+2026-02-07 01:21:21,854 - INFO - Loaded yellow_2025_11.parquet: 4181444 rows, 20 columns
+2026-02-07 01:21:21,855 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:22,205 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:22,206 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:21:22,206 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:21:22,207 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:22,227 - INFO - Filtered 25 ghost trips
+2026-02-07 01:21:22,244 - INFO - Processed yellow 2025-11: 975 clean rows
+2026-02-07 01:21:22,244 - INFO - Skipping yellow 2025-12 (not available)
+2026-02-07 01:21:22,245 - INFO - Processing green 2024-01 (SAFE MODE)
+2026-02-07 01:21:22,263 - INFO - Loaded green_2024_01.parquet: 56551 rows, 20 columns
+2026-02-07 01:21:22,264 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,270 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:22,270 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:22,271 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,272 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:22,296 - INFO - Filtered 58 ghost trips
+2026-02-07 01:21:22,316 - INFO - Processed green 2024-01: 942 clean rows
+2026-02-07 01:21:22,317 - INFO - Processing green 2024-02 (SAFE MODE)
+2026-02-07 01:21:22,334 - INFO - Loaded green_2024_02.parquet: 53577 rows, 20 columns
+2026-02-07 01:21:22,335 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,340 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:22,341 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:22,341 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,342 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:22,367 - INFO - Filtered 66 ghost trips
+2026-02-07 01:21:22,385 - INFO - Processed green 2024-02: 934 clean rows
+2026-02-07 01:21:22,385 - INFO - Processing green 2024-03 (SAFE MODE)
+2026-02-07 01:21:22,405 - INFO - Loaded green_2024_03.parquet: 57457 rows, 20 columns
+2026-02-07 01:21:22,406 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,411 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:22,412 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:22,412 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,413 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:22,441 - INFO - Filtered 51 ghost trips
+2026-02-07 01:21:22,459 - INFO - Processed green 2024-03: 949 clean rows
+2026-02-07 01:21:22,460 - INFO - Processing green 2024-04 (SAFE MODE)
+2026-02-07 01:21:22,479 - INFO - Loaded green_2024_04.parquet: 56471 rows, 20 columns
+2026-02-07 01:21:22,480 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,487 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:22,487 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:22,488 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,488 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:22,515 - INFO - Filtered 67 ghost trips
+2026-02-07 01:21:22,536 - INFO - Processed green 2024-04: 933 clean rows
+2026-02-07 01:21:22,537 - INFO - Processing green 2024-05 (SAFE MODE)
+2026-02-07 01:21:22,557 - INFO - Loaded green_2024_05.parquet: 61003 rows, 20 columns
+2026-02-07 01:21:22,557 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,563 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:22,564 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:22,564 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,565 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:22,593 - INFO - Filtered 57 ghost trips
+2026-02-07 01:21:22,610 - INFO - Processed green 2024-05: 943 clean rows
+2026-02-07 01:21:22,611 - INFO - Processing green 2024-06 (SAFE MODE)
+2026-02-07 01:21:22,630 - INFO - Loaded green_2024_06.parquet: 54748 rows, 20 columns
+2026-02-07 01:21:22,631 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,637 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:22,638 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:22,638 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,639 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:22,665 - INFO - Filtered 63 ghost trips
+2026-02-07 01:21:22,685 - INFO - Processed green 2024-06: 937 clean rows
+2026-02-07 01:21:22,686 - INFO - Processing green 2024-07 (SAFE MODE)
+2026-02-07 01:21:22,704 - INFO - Loaded green_2024_07.parquet: 51837 rows, 20 columns
+2026-02-07 01:21:22,704 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,710 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:22,710 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:22,711 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,711 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:22,738 - INFO - Filtered 77 ghost trips
+2026-02-07 01:21:22,757 - INFO - Processed green 2024-07: 923 clean rows
+2026-02-07 01:21:22,758 - INFO - Processing green 2024-08 (SAFE MODE)
+2026-02-07 01:21:22,777 - INFO - Loaded green_2024_08.parquet: 51771 rows, 20 columns
+2026-02-07 01:21:22,778 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,784 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:22,785 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:22,785 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,786 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:22,813 - INFO - Filtered 48 ghost trips
+2026-02-07 01:21:22,834 - INFO - Processed green 2024-08: 952 clean rows
+2026-02-07 01:21:22,834 - INFO - Processing green 2024-09 (SAFE MODE)
+2026-02-07 01:21:22,853 - INFO - Loaded green_2024_09.parquet: 54440 rows, 20 columns
+2026-02-07 01:21:22,854 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,859 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:22,860 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:22,861 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,862 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:22,892 - INFO - Filtered 57 ghost trips
+2026-02-07 01:21:22,911 - INFO - Processed green 2024-09: 943 clean rows
+2026-02-07 01:21:22,911 - INFO - Processing green 2024-10 (SAFE MODE)
+2026-02-07 01:21:22,929 - INFO - Loaded green_2024_10.parquet: 56147 rows, 20 columns
+2026-02-07 01:21:22,930 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,937 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:22,937 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:22,938 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:22,939 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:22,964 - INFO - Filtered 51 ghost trips
+2026-02-07 01:21:22,986 - INFO - Processed green 2024-10: 949 clean rows
+2026-02-07 01:21:22,988 - INFO - Processing green 2024-11 (SAFE MODE)
+2026-02-07 01:21:23,006 - INFO - Loaded green_2024_11.parquet: 52222 rows, 20 columns
+2026-02-07 01:21:23,006 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:23,012 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:23,012 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:23,013 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:23,014 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:23,041 - INFO - Filtered 55 ghost trips
+2026-02-07 01:21:23,060 - INFO - Processed green 2024-11: 945 clean rows
+2026-02-07 01:21:23,061 - INFO - Processing green 2024-12 (SAFE MODE)
+2026-02-07 01:21:23,077 - INFO - Loaded green_2024_12.parquet: 53994 rows, 20 columns
+2026-02-07 01:21:23,078 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:23,083 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:23,084 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:23,084 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:21:23,085 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:23,111 - INFO - Filtered 62 ghost trips
+2026-02-07 01:21:23,129 - INFO - Processed green 2024-12: 938 clean rows
+2026-02-07 01:21:23,129 - INFO - Processing green 2025-01 (SAFE MODE)
+2026-02-07 01:21:23,155 - INFO - Loaded green_2025_01.parquet: 48326 rows, 21 columns
+2026-02-07 01:21:23,156 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,164 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:23,165 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:23,166 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,167 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:23,228 - INFO - Filtered 57 ghost trips
+2026-02-07 01:21:23,265 - INFO - Processed green 2025-01: 943 clean rows
+2026-02-07 01:21:23,266 - INFO - Processing green 2025-02 (SAFE MODE)
+2026-02-07 01:21:23,295 - INFO - Loaded green_2025_02.parquet: 46621 rows, 21 columns
+2026-02-07 01:21:23,296 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,307 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:23,307 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:23,308 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,309 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:23,361 - INFO - Filtered 68 ghost trips
+2026-02-07 01:21:23,400 - INFO - Processed green 2025-02: 932 clean rows
+2026-02-07 01:21:23,402 - INFO - Processing green 2025-03 (SAFE MODE)
+2026-02-07 01:21:23,459 - INFO - Loaded green_2025_03.parquet: 51539 rows, 21 columns
+2026-02-07 01:21:23,465 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,473 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:23,475 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:23,476 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,477 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:23,518 - INFO - Filtered 72 ghost trips
+2026-02-07 01:21:23,542 - INFO - Processed green 2025-03: 928 clean rows
+2026-02-07 01:21:23,542 - INFO - Processing green 2025-04 (SAFE MODE)
+2026-02-07 01:21:23,558 - INFO - Loaded green_2025_04.parquet: 52132 rows, 21 columns
+2026-02-07 01:21:23,558 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,565 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:23,565 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:23,565 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,566 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:23,588 - INFO - Filtered 59 ghost trips
+2026-02-07 01:21:23,602 - INFO - Processed green 2025-04: 941 clean rows
+2026-02-07 01:21:23,603 - INFO - Processing green 2025-05 (SAFE MODE)
+2026-02-07 01:21:23,618 - INFO - Loaded green_2025_05.parquet: 55399 rows, 21 columns
+2026-02-07 01:21:23,618 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,623 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:23,624 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:23,624 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,625 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:23,646 - INFO - Filtered 72 ghost trips
+2026-02-07 01:21:23,662 - INFO - Processed green 2025-05: 928 clean rows
+2026-02-07 01:21:23,662 - INFO - Processing green 2025-06 (SAFE MODE)
+2026-02-07 01:21:23,677 - INFO - Loaded green_2025_06.parquet: 49390 rows, 21 columns
+2026-02-07 01:21:23,677 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,682 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:23,683 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:23,683 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,684 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:23,720 - INFO - Filtered 63 ghost trips
+2026-02-07 01:21:23,740 - INFO - Processed green 2025-06: 937 clean rows
+2026-02-07 01:21:23,740 - INFO - Processing green 2025-07 (SAFE MODE)
+2026-02-07 01:21:23,755 - INFO - Loaded green_2025_07.parquet: 48205 rows, 21 columns
+2026-02-07 01:21:23,755 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,760 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:23,761 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:23,761 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,762 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:23,786 - INFO - Filtered 33 ghost trips
+2026-02-07 01:21:23,804 - INFO - Processed green 2025-07: 967 clean rows
+2026-02-07 01:21:23,805 - INFO - Processing green 2025-08 (SAFE MODE)
+2026-02-07 01:21:23,820 - INFO - Loaded green_2025_08.parquet: 46306 rows, 21 columns
+2026-02-07 01:21:23,821 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,825 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:23,825 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:23,826 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,826 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:23,852 - INFO - Filtered 52 ghost trips
+2026-02-07 01:21:23,870 - INFO - Processed green 2025-08: 948 clean rows
+2026-02-07 01:21:23,871 - INFO - Processing green 2025-09 (SAFE MODE)
+2026-02-07 01:21:23,887 - INFO - Loaded green_2025_09.parquet: 48893 rows, 21 columns
+2026-02-07 01:21:23,888 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,893 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:23,893 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:23,894 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,894 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:23,922 - INFO - Filtered 44 ghost trips
+2026-02-07 01:21:23,937 - INFO - Processed green 2025-09: 956 clean rows
+2026-02-07 01:21:23,938 - INFO - Processing green 2025-10 (SAFE MODE)
+2026-02-07 01:21:23,953 - INFO - Loaded green_2025_10.parquet: 49416 rows, 21 columns
+2026-02-07 01:21:23,953 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,958 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:23,959 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:23,959 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:23,960 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:23,982 - INFO - Filtered 37 ghost trips
+2026-02-07 01:21:23,999 - INFO - Processed green 2025-10: 963 clean rows
+2026-02-07 01:21:23,999 - INFO - Processing green 2025-11 (SAFE MODE)
+2026-02-07 01:21:24,013 - INFO - Loaded green_2025_11.parquet: 46912 rows, 21 columns
+2026-02-07 01:21:24,014 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:24,019 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:21:24,019 - INFO - Inspecting schema for green taxi
+2026-02-07 01:21:24,020 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:21:24,020 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:21:24,042 - INFO - Filtered 49 ghost trips
+2026-02-07 01:21:24,060 - INFO - Processed green 2025-11: 951 clean rows
+2026-02-07 01:21:24,061 - INFO - Skipping green 2025-12 (not available)
+2026-02-07 01:21:24,073 - INFO - 
+==================================================
+2026-02-07 01:21:24,074 - INFO - ETL PROCESSING SUMMARY (SAFE MODE)
+2026-02-07 01:21:24,074 - INFO - ==================================================
+2026-02-07 01:21:24,074 - INFO - Yellow 2024: 12/12 months processed
+2026-02-07 01:21:24,075 - INFO - Yellow 2025: 11/12 months processed
+2026-02-07 01:21:24,075 - INFO - Green 2024: 12/12 months processed
+2026-02-07 01:21:24,075 - INFO - Green 2025: 11/12 months processed
+2026-02-07 01:21:24,076 - INFO - ETL             PASS
+2026-02-07 01:21:24,076 - INFO - ============================================================
+2026-02-07 01:21:24,077 - INFO - STEP 3: DATA ANALYSIS
+2026-02-07 01:21:24,077 - INFO - ============================================================
+2026-02-07 01:21:24,338 - INFO - Aggregating data for visualization
+2026-02-07 01:21:24,338 - INFO - Analyzing border effect
+2026-02-07 01:21:35,677 - INFO - Analyzing congestion velocity
+2026-02-07 01:21:40,619 - INFO - Analyzing tip crowding out effect
+2026-02-07 01:21:42,478 - INFO - Analyzing traffic flow for 2025
+2026-02-07 01:21:43,595 - INFO - Analyzing traffic flow for 2024
+2026-02-07 01:21:44,728 - INFO - Analyzing surcharge compliance
+2026-02-07 01:21:49,489 - INFO - Comparing trip volumes Q1 2024 vs Q1 2025
+2026-02-07 01:21:50,091 - INFO - Aggregation complete
+2026-02-07 01:21:50,092 - INFO - Analysis completed
+2026-02-07 01:21:50,092 - INFO - ANALYSIS        PASS
+2026-02-07 01:21:50,093 - INFO - ============================================================
+2026-02-07 01:21:50,093 - INFO - STEP 4: VISUALIZATION
+2026-02-07 01:21:50,093 - INFO - ============================================================
+2026-02-07 01:21:52,393 - INFO - Loaded aggregated data
+2026-02-07 01:21:55,045 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-07 01:21:55,048 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-07 01:21:55,391 - INFO - Created demo visualizations
+2026-02-07 01:21:55,391 - INFO - VISUALIZATION   PASS
+2026-02-07 01:21:55,392 - INFO - ============================================================
+2026-02-07 01:21:55,392 - INFO - STEP 5: REPORT GENERATION
+2026-02-07 01:21:55,393 - INFO - ============================================================
+2026-02-07 01:21:55,394 - INFO - Created report
+2026-02-07 01:21:55,395 - INFO - REPORT          PASS
+2026-02-07 01:21:55,395 - INFO - ============================================================
+2026-02-07 01:21:55,395 - INFO - PIPELINE SUMMARY
+2026-02-07 01:21:55,396 - INFO - ============================================================
+2026-02-07 01:21:55,396 - INFO - SCRAPING        PASS
+2026-02-07 01:21:55,397 - INFO - ETL             PASS
+2026-02-07 01:21:55,397 - INFO - ANALYSIS        PASS
+2026-02-07 01:21:55,397 - INFO - VISUALIZATION   PASS
+2026-02-07 01:21:55,398 - INFO - REPORT          PASS
+2026-02-07 01:21:55,398 - INFO - ------------------------------------------------------------
+2026-02-07 01:21:55,399 - INFO - Overall: 5/5 steps successful
+2026-02-07 01:21:55,399 - INFO - Pipeline completed with acceptable results
+2026-02-07 01:21:55,399 - INFO - 
+Next steps:
+2026-02-07 01:21:55,400 - INFO - 1. Run dashboard: streamlit run streamlit_app.py
+2026-02-07 01:21:55,400 - INFO - 2. Check outputs in outputs/ directory
+2026-02-07 01:24:18,443 - INFO - ============================================================
+2026-02-07 01:24:18,444 - INFO - NYC CONGESTION PRICING AUDIT - SIMPLIFIED
+2026-02-07 01:24:18,444 - INFO - Start Time: 2026-02-07 01:24:18
+2026-02-07 01:24:18,445 - INFO - ============================================================
+2026-02-07 01:24:18,445 - INFO - ============================================================
+2026-02-07 01:24:18,446 - INFO - STEP 1: DATA SCRAPING
+2026-02-07 01:24:18,446 - INFO - ============================================================
+2026-02-07 01:24:18,447 - INFO - Test mode: Skipping actual data scraping
+2026-02-07 01:24:18,447 - INFO - Using existing data if available
+2026-02-07 01:24:18,448 - INFO - SCRAPING        PASS
+2026-02-07 01:24:18,448 - INFO - ============================================================
+2026-02-07 01:24:18,449 - INFO - STEP 2: ETL PROCESSING
+2026-02-07 01:24:18,449 - INFO - ============================================================
+2026-02-07 01:24:21,451 - INFO - Running in test mode - processing small sample
+2026-02-07 01:24:21,451 - INFO - Processing yellow 2024-01 (SAFE MODE)
+2026-02-07 01:24:21,908 - INFO - Loaded yellow_2024_01.parquet: 2964624 rows, 19 columns
+2026-02-07 01:24:21,909 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:22,171 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:22,171 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:22,172 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:22,173 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:22,200 - INFO - Filtered 11 ghost trips
+2026-02-07 01:24:22,222 - INFO - Processed yellow 2024-01: 989 clean rows
+2026-02-07 01:24:22,222 - INFO - Processing yellow 2024-02 (SAFE MODE)
+2026-02-07 01:24:22,669 - INFO - Loaded yellow_2024_02.parquet: 3007526 rows, 19 columns
+2026-02-07 01:24:22,670 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:22,948 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:22,948 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:22,949 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:22,949 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:22,977 - INFO - Filtered 29 ghost trips
+2026-02-07 01:24:22,995 - INFO - Processed yellow 2024-02: 971 clean rows
+2026-02-07 01:24:22,996 - INFO - Processing yellow 2024-03 (SAFE MODE)
+2026-02-07 01:24:23,568 - INFO - Loaded yellow_2024_03.parquet: 3582628 rows, 19 columns
+2026-02-07 01:24:23,569 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:23,835 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:23,836 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:23,836 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:23,837 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:23,858 - INFO - Filtered 30 ghost trips
+2026-02-07 01:24:23,871 - INFO - Processed yellow 2024-03: 970 clean rows
+2026-02-07 01:24:23,872 - INFO - Processing yellow 2024-04 (SAFE MODE)
+2026-02-07 01:24:24,338 - INFO - Loaded yellow_2024_04.parquet: 3514289 rows, 19 columns
+2026-02-07 01:24:24,338 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:24,616 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:24,616 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:24,617 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:24,617 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:24,635 - INFO - Filtered 10 ghost trips
+2026-02-07 01:24:24,648 - INFO - Processed yellow 2024-04: 990 clean rows
+2026-02-07 01:24:24,649 - INFO - Processing yellow 2024-05 (SAFE MODE)
+2026-02-07 01:24:25,178 - INFO - Loaded yellow_2024_05.parquet: 3723833 rows, 19 columns
+2026-02-07 01:24:25,178 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:25,451 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:25,452 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:25,452 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:25,453 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:25,471 - INFO - Filtered 9 ghost trips
+2026-02-07 01:24:25,487 - INFO - Processed yellow 2024-05: 991 clean rows
+2026-02-07 01:24:25,487 - INFO - Processing yellow 2024-06 (SAFE MODE)
+2026-02-07 01:24:25,988 - INFO - Loaded yellow_2024_06.parquet: 3539193 rows, 19 columns
+2026-02-07 01:24:25,989 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:26,235 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:26,236 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:26,236 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:26,237 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:26,264 - INFO - Filtered 18 ghost trips
+2026-02-07 01:24:26,281 - INFO - Processed yellow 2024-06: 982 clean rows
+2026-02-07 01:24:26,282 - INFO - Processing yellow 2024-07 (SAFE MODE)
+2026-02-07 01:24:26,736 - INFO - Loaded yellow_2024_07.parquet: 3076903 rows, 19 columns
+2026-02-07 01:24:26,736 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:26,957 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:26,957 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:26,958 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:26,958 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:26,974 - INFO - Filtered 15 ghost trips
+2026-02-07 01:24:26,988 - INFO - Processed yellow 2024-07: 985 clean rows
+2026-02-07 01:24:26,988 - INFO - Processing yellow 2024-08 (SAFE MODE)
+2026-02-07 01:24:27,392 - INFO - Loaded yellow_2024_08.parquet: 2979183 rows, 19 columns
+2026-02-07 01:24:27,392 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:27,615 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:27,616 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:27,616 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:27,617 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:27,635 - INFO - Filtered 21 ghost trips
+2026-02-07 01:24:27,649 - INFO - Processed yellow 2024-08: 979 clean rows
+2026-02-07 01:24:27,649 - INFO - Processing yellow 2024-09 (SAFE MODE)
+2026-02-07 01:24:28,129 - INFO - Loaded yellow_2024_09.parquet: 3633030 rows, 19 columns
+2026-02-07 01:24:28,130 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:28,373 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:28,374 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:28,374 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:28,375 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:28,398 - INFO - Filtered 17 ghost trips
+2026-02-07 01:24:28,415 - INFO - Processed yellow 2024-09: 983 clean rows
+2026-02-07 01:24:28,416 - INFO - Processing yellow 2024-10 (SAFE MODE)
+2026-02-07 01:24:28,923 - INFO - Loaded yellow_2024_10.parquet: 3833771 rows, 19 columns
+2026-02-07 01:24:28,923 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:29,225 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:29,225 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:29,226 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:29,226 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:29,247 - INFO - Filtered 23 ghost trips
+2026-02-07 01:24:29,261 - INFO - Processed yellow 2024-10: 977 clean rows
+2026-02-07 01:24:29,262 - INFO - Processing yellow 2024-11 (SAFE MODE)
+2026-02-07 01:24:29,758 - INFO - Loaded yellow_2024_11.parquet: 3646369 rows, 19 columns
+2026-02-07 01:24:29,759 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:30,004 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:30,005 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:30,005 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:30,005 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:30,023 - INFO - Filtered 23 ghost trips
+2026-02-07 01:24:30,036 - INFO - Processed yellow 2024-11: 977 clean rows
+2026-02-07 01:24:30,037 - INFO - Processing yellow 2024-12 (SAFE MODE)
+2026-02-07 01:24:30,564 - INFO - Loaded yellow_2024_12.parquet: 3668371 rows, 19 columns
+2026-02-07 01:24:30,565 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:30,884 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:30,885 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:30,885 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee']
+2026-02-07 01:24:30,885 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:30,912 - INFO - Filtered 11 ghost trips
+2026-02-07 01:24:30,930 - INFO - Processed yellow 2024-12: 989 clean rows
+2026-02-07 01:24:30,930 - INFO - Processing yellow 2025-01 (SAFE MODE)
+2026-02-07 01:24:31,419 - INFO - Loaded yellow_2025_01.parquet: 3475226 rows, 20 columns
+2026-02-07 01:24:31,420 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:31,718 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:31,718 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:31,719 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:31,719 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:31,737 - INFO - Filtered 30 ghost trips
+2026-02-07 01:24:31,752 - INFO - Processed yellow 2025-01: 970 clean rows
+2026-02-07 01:24:31,752 - INFO - Processing yellow 2025-02 (SAFE MODE)
+2026-02-07 01:24:32,261 - INFO - Loaded yellow_2025_02.parquet: 3577543 rows, 20 columns
+2026-02-07 01:24:32,261 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:32,523 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:32,524 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:32,524 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:32,525 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:32,546 - INFO - Filtered 24 ghost trips
+2026-02-07 01:24:32,562 - INFO - Processed yellow 2025-02: 976 clean rows
+2026-02-07 01:24:32,563 - INFO - Processing yellow 2025-03 (SAFE MODE)
+2026-02-07 01:24:33,115 - INFO - Loaded yellow_2025_03.parquet: 4145257 rows, 20 columns
+2026-02-07 01:24:33,115 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:33,451 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:33,452 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:33,452 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:33,453 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:33,466 - INFO - Filtered 28 ghost trips
+2026-02-07 01:24:33,483 - INFO - Processed yellow 2025-03: 972 clean rows
+2026-02-07 01:24:33,484 - INFO - Processing yellow 2025-04 (SAFE MODE)
+2026-02-07 01:24:34,008 - INFO - Loaded yellow_2025_04.parquet: 3970553 rows, 20 columns
+2026-02-07 01:24:34,009 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:34,344 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:34,344 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:34,345 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:34,345 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:34,370 - INFO - Filtered 16 ghost trips
+2026-02-07 01:24:34,386 - INFO - Processed yellow 2025-04: 984 clean rows
+2026-02-07 01:24:34,387 - INFO - Processing yellow 2025-05 (SAFE MODE)
+2026-02-07 01:24:35,027 - INFO - Loaded yellow_2025_05.parquet: 4591845 rows, 20 columns
+2026-02-07 01:24:35,028 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:35,423 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:35,424 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:35,424 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:35,425 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:35,439 - INFO - Filtered 28 ghost trips
+2026-02-07 01:24:35,456 - INFO - Processed yellow 2025-05: 972 clean rows
+2026-02-07 01:24:35,457 - INFO - Processing yellow 2025-06 (SAFE MODE)
+2026-02-07 01:24:36,003 - INFO - Loaded yellow_2025_06.parquet: 4322960 rows, 20 columns
+2026-02-07 01:24:36,003 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:36,393 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:36,394 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:36,394 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:36,395 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:36,421 - INFO - Filtered 41 ghost trips
+2026-02-07 01:24:36,441 - INFO - Processed yellow 2025-06: 959 clean rows
+2026-02-07 01:24:36,442 - INFO - Processing yellow 2025-07 (SAFE MODE)
+2026-02-07 01:24:36,957 - INFO - Loaded yellow_2025_07.parquet: 3898963 rows, 20 columns
+2026-02-07 01:24:36,957 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:37,304 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:37,304 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:37,305 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:37,305 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:37,322 - INFO - Filtered 39 ghost trips
+2026-02-07 01:24:37,335 - INFO - Processed yellow 2025-07: 961 clean rows
+2026-02-07 01:24:37,336 - INFO - Processing yellow 2025-08 (SAFE MODE)
+2026-02-07 01:24:37,791 - INFO - Loaded yellow_2025_08.parquet: 3574091 rows, 20 columns
+2026-02-07 01:24:37,792 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:38,043 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:38,044 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:38,044 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:38,045 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:38,060 - INFO - Filtered 23 ghost trips
+2026-02-07 01:24:38,073 - INFO - Processed yellow 2025-08: 977 clean rows
+2026-02-07 01:24:38,074 - INFO - Processing yellow 2025-09 (SAFE MODE)
+2026-02-07 01:24:38,595 - INFO - Loaded yellow_2025_09.parquet: 4251015 rows, 20 columns
+2026-02-07 01:24:38,596 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:38,986 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:38,986 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:38,987 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:38,987 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:39,003 - INFO - Filtered 46 ghost trips
+2026-02-07 01:24:39,017 - INFO - Processed yellow 2025-09: 954 clean rows
+2026-02-07 01:24:39,017 - INFO - Processing yellow 2025-10 (SAFE MODE)
+2026-02-07 01:24:39,566 - INFO - Loaded yellow_2025_10.parquet: 4428699 rows, 20 columns
+2026-02-07 01:24:39,567 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:39,984 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:39,985 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:39,985 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:39,986 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:40,006 - INFO - Filtered 27 ghost trips
+2026-02-07 01:24:40,023 - INFO - Processed yellow 2025-10: 973 clean rows
+2026-02-07 01:24:40,024 - INFO - Processing yellow 2025-11 (SAFE MODE)
+2026-02-07 01:24:40,565 - INFO - Loaded yellow_2025_11.parquet: 4181444 rows, 20 columns
+2026-02-07 01:24:40,565 - INFO - Columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:40,907 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:40,908 - INFO - Inspecting schema for yellow taxi
+2026-02-07 01:24:40,908 - INFO - Available columns: ['VendorID', 'tpep_pickup_datetime', 'tpep_dropoff_datetime', 'passenger_count', 'trip_distance', 'RatecodeID', 'store_and_fwd_flag', 'PULocationID', 'DOLocationID', 'payment_type', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'improvement_surcharge', 'total_amount', 'congestion_surcharge', 'Airport_fee', 'cbd_congestion_fee']
+2026-02-07 01:24:40,909 - INFO - Found mappings: {'pickup_datetime': 'tpep_pickup_datetime', 'dropoff_datetime': 'tpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:40,928 - INFO - Filtered 25 ghost trips
+2026-02-07 01:24:40,942 - INFO - Processed yellow 2025-11: 975 clean rows
+2026-02-07 01:24:40,942 - INFO - Skipping yellow 2025-12 (not available)
+2026-02-07 01:24:40,943 - INFO - Processing green 2024-01 (SAFE MODE)
+2026-02-07 01:24:40,956 - INFO - Loaded green_2024_01.parquet: 56551 rows, 20 columns
+2026-02-07 01:24:40,956 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:40,961 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:40,962 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:40,962 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:40,963 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:40,988 - INFO - Filtered 58 ghost trips
+2026-02-07 01:24:41,003 - INFO - Processed green 2024-01: 942 clean rows
+2026-02-07 01:24:41,004 - INFO - Processing green 2024-02 (SAFE MODE)
+2026-02-07 01:24:41,024 - INFO - Loaded green_2024_02.parquet: 53577 rows, 20 columns
+2026-02-07 01:24:41,024 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,030 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,030 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,031 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,032 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,058 - INFO - Filtered 66 ghost trips
+2026-02-07 01:24:41,075 - INFO - Processed green 2024-02: 934 clean rows
+2026-02-07 01:24:41,075 - INFO - Processing green 2024-03 (SAFE MODE)
+2026-02-07 01:24:41,091 - INFO - Loaded green_2024_03.parquet: 57457 rows, 20 columns
+2026-02-07 01:24:41,091 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,097 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,097 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,097 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,098 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,118 - INFO - Filtered 51 ghost trips
+2026-02-07 01:24:41,133 - INFO - Processed green 2024-03: 949 clean rows
+2026-02-07 01:24:41,133 - INFO - Processing green 2024-04 (SAFE MODE)
+2026-02-07 01:24:41,149 - INFO - Loaded green_2024_04.parquet: 56471 rows, 20 columns
+2026-02-07 01:24:41,149 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,154 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,154 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,154 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,155 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,178 - INFO - Filtered 67 ghost trips
+2026-02-07 01:24:41,194 - INFO - Processed green 2024-04: 933 clean rows
+2026-02-07 01:24:41,194 - INFO - Processing green 2024-05 (SAFE MODE)
+2026-02-07 01:24:41,213 - INFO - Loaded green_2024_05.parquet: 61003 rows, 20 columns
+2026-02-07 01:24:41,215 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,222 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,222 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,223 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,223 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,249 - INFO - Filtered 57 ghost trips
+2026-02-07 01:24:41,267 - INFO - Processed green 2024-05: 943 clean rows
+2026-02-07 01:24:41,267 - INFO - Processing green 2024-06 (SAFE MODE)
+2026-02-07 01:24:41,286 - INFO - Loaded green_2024_06.parquet: 54748 rows, 20 columns
+2026-02-07 01:24:41,286 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,291 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,292 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,292 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,293 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,320 - INFO - Filtered 63 ghost trips
+2026-02-07 01:24:41,335 - INFO - Processed green 2024-06: 937 clean rows
+2026-02-07 01:24:41,336 - INFO - Processing green 2024-07 (SAFE MODE)
+2026-02-07 01:24:41,353 - INFO - Loaded green_2024_07.parquet: 51837 rows, 20 columns
+2026-02-07 01:24:41,354 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,359 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,359 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,360 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,361 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,387 - INFO - Filtered 77 ghost trips
+2026-02-07 01:24:41,406 - INFO - Processed green 2024-07: 923 clean rows
+2026-02-07 01:24:41,406 - INFO - Processing green 2024-08 (SAFE MODE)
+2026-02-07 01:24:41,423 - INFO - Loaded green_2024_08.parquet: 51771 rows, 20 columns
+2026-02-07 01:24:41,424 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,430 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,430 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,431 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,431 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,456 - INFO - Filtered 48 ghost trips
+2026-02-07 01:24:41,474 - INFO - Processed green 2024-08: 952 clean rows
+2026-02-07 01:24:41,474 - INFO - Processing green 2024-09 (SAFE MODE)
+2026-02-07 01:24:41,493 - INFO - Loaded green_2024_09.parquet: 54440 rows, 20 columns
+2026-02-07 01:24:41,494 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,499 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,500 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,500 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,501 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,525 - INFO - Filtered 57 ghost trips
+2026-02-07 01:24:41,543 - INFO - Processed green 2024-09: 943 clean rows
+2026-02-07 01:24:41,544 - INFO - Processing green 2024-10 (SAFE MODE)
+2026-02-07 01:24:41,562 - INFO - Loaded green_2024_10.parquet: 56147 rows, 20 columns
+2026-02-07 01:24:41,562 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,568 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,568 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,569 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,569 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,596 - INFO - Filtered 51 ghost trips
+2026-02-07 01:24:41,613 - INFO - Processed green 2024-10: 949 clean rows
+2026-02-07 01:24:41,614 - INFO - Processing green 2024-11 (SAFE MODE)
+2026-02-07 01:24:41,632 - INFO - Loaded green_2024_11.parquet: 52222 rows, 20 columns
+2026-02-07 01:24:41,632 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,638 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,638 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,639 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,639 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,665 - INFO - Filtered 55 ghost trips
+2026-02-07 01:24:41,683 - INFO - Processed green 2024-11: 945 clean rows
+2026-02-07 01:24:41,683 - INFO - Processing green 2024-12 (SAFE MODE)
+2026-02-07 01:24:41,701 - INFO - Loaded green_2024_12.parquet: 53994 rows, 20 columns
+2026-02-07 01:24:41,701 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,706 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,707 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,707 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge']
+2026-02-07 01:24:41,708 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,733 - INFO - Filtered 62 ghost trips
+2026-02-07 01:24:41,752 - INFO - Processed green 2024-12: 938 clean rows
+2026-02-07 01:24:41,754 - INFO - Processing green 2025-01 (SAFE MODE)
+2026-02-07 01:24:41,793 - INFO - Loaded green_2025_01.parquet: 48326 rows, 21 columns
+2026-02-07 01:24:41,823 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:41,841 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,849 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,850 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:41,851 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,890 - INFO - Filtered 57 ghost trips
+2026-02-07 01:24:41,907 - INFO - Processed green 2025-01: 943 clean rows
+2026-02-07 01:24:41,908 - INFO - Processing green 2025-02 (SAFE MODE)
+2026-02-07 01:24:41,923 - INFO - Loaded green_2025_02.parquet: 46621 rows, 21 columns
+2026-02-07 01:24:41,924 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:41,929 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:41,930 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:41,930 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:41,931 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:41,958 - INFO - Filtered 68 ghost trips
+2026-02-07 01:24:41,977 - INFO - Processed green 2025-02: 932 clean rows
+2026-02-07 01:24:41,978 - INFO - Processing green 2025-03 (SAFE MODE)
+2026-02-07 01:24:41,995 - INFO - Loaded green_2025_03.parquet: 51539 rows, 21 columns
+2026-02-07 01:24:41,996 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,001 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:42,002 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:42,002 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,003 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:42,031 - INFO - Filtered 72 ghost trips
+2026-02-07 01:24:42,049 - INFO - Processed green 2025-03: 928 clean rows
+2026-02-07 01:24:42,050 - INFO - Processing green 2025-04 (SAFE MODE)
+2026-02-07 01:24:42,070 - INFO - Loaded green_2025_04.parquet: 52132 rows, 21 columns
+2026-02-07 01:24:42,071 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,077 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:42,077 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:42,078 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,078 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:42,106 - INFO - Filtered 59 ghost trips
+2026-02-07 01:24:42,124 - INFO - Processed green 2025-04: 941 clean rows
+2026-02-07 01:24:42,124 - INFO - Processing green 2025-05 (SAFE MODE)
+2026-02-07 01:24:42,143 - INFO - Loaded green_2025_05.parquet: 55399 rows, 21 columns
+2026-02-07 01:24:42,144 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,149 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:42,150 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:42,150 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,151 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:42,179 - INFO - Filtered 72 ghost trips
+2026-02-07 01:24:42,198 - INFO - Processed green 2025-05: 928 clean rows
+2026-02-07 01:24:42,198 - INFO - Processing green 2025-06 (SAFE MODE)
+2026-02-07 01:24:42,218 - INFO - Loaded green_2025_06.parquet: 49390 rows, 21 columns
+2026-02-07 01:24:42,218 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,223 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:42,224 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:42,224 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,225 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:42,253 - INFO - Filtered 63 ghost trips
+2026-02-07 01:24:42,272 - INFO - Processed green 2025-06: 937 clean rows
+2026-02-07 01:24:42,272 - INFO - Processing green 2025-07 (SAFE MODE)
+2026-02-07 01:24:42,289 - INFO - Loaded green_2025_07.parquet: 48205 rows, 21 columns
+2026-02-07 01:24:42,289 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,295 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:42,295 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:42,296 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,297 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:42,322 - INFO - Filtered 33 ghost trips
+2026-02-07 01:24:42,340 - INFO - Processed green 2025-07: 967 clean rows
+2026-02-07 01:24:42,340 - INFO - Processing green 2025-08 (SAFE MODE)
+2026-02-07 01:24:42,358 - INFO - Loaded green_2025_08.parquet: 46306 rows, 21 columns
+2026-02-07 01:24:42,358 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,365 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:42,365 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:42,366 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,367 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:42,391 - INFO - Filtered 52 ghost trips
+2026-02-07 01:24:42,409 - INFO - Processed green 2025-08: 948 clean rows
+2026-02-07 01:24:42,409 - INFO - Processing green 2025-09 (SAFE MODE)
+2026-02-07 01:24:42,426 - INFO - Loaded green_2025_09.parquet: 48893 rows, 21 columns
+2026-02-07 01:24:42,426 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,431 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:42,432 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:42,432 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,433 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:42,459 - INFO - Filtered 44 ghost trips
+2026-02-07 01:24:42,476 - INFO - Processed green 2025-09: 956 clean rows
+2026-02-07 01:24:42,477 - INFO - Processing green 2025-10 (SAFE MODE)
+2026-02-07 01:24:42,493 - INFO - Loaded green_2025_10.parquet: 49416 rows, 21 columns
+2026-02-07 01:24:42,493 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,498 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:42,499 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:42,499 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,500 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:42,548 - INFO - Filtered 37 ghost trips
+2026-02-07 01:24:42,587 - INFO - Processed green 2025-10: 963 clean rows
+2026-02-07 01:24:42,589 - INFO - Processing green 2025-11 (SAFE MODE)
+2026-02-07 01:24:42,617 - INFO - Loaded green_2025_11.parquet: 46912 rows, 21 columns
+2026-02-07 01:24:42,618 - INFO - Columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,627 - INFO - Sampled 1000 rows for processing
+2026-02-07 01:24:42,628 - INFO - Inspecting schema for green taxi
+2026-02-07 01:24:42,629 - INFO - Available columns: ['VendorID', 'lpep_pickup_datetime', 'lpep_dropoff_datetime', 'store_and_fwd_flag', 'RatecodeID', 'PULocationID', 'DOLocationID', 'passenger_count', 'trip_distance', 'fare_amount', 'extra', 'mta_tax', 'tip_amount', 'tolls_amount', 'ehail_fee', 'improvement_surcharge', 'total_amount', 'payment_type', 'trip_type', 'congestion_surcharge', 'cbd_congestion_fee']
+2026-02-07 01:24:42,630 - INFO - Found mappings: {'pickup_datetime': 'lpep_pickup_datetime', 'dropoff_datetime': 'lpep_dropoff_datetime', 'pickup_location': 'PULocationID', 'dropoff_location': 'DOLocationID', 'fare': 'fare_amount', 'surcharge': 'congestion_surcharge', 'distance': 'trip_distance', 'total': 'total_amount'}
+2026-02-07 01:24:42,681 - INFO - Filtered 49 ghost trips
+2026-02-07 01:24:42,711 - INFO - Processed green 2025-11: 951 clean rows
+2026-02-07 01:24:42,713 - INFO - Skipping green 2025-12 (not available)
+2026-02-07 01:24:42,734 - INFO - 
+==================================================
+2026-02-07 01:24:42,735 - INFO - ETL PROCESSING SUMMARY (SAFE MODE)
+2026-02-07 01:24:42,735 - INFO - ==================================================
+2026-02-07 01:24:42,736 - INFO - Yellow 2024: 12/12 months processed
+2026-02-07 01:24:42,737 - INFO - Yellow 2025: 11/12 months processed
+2026-02-07 01:24:42,738 - INFO - Green 2024: 12/12 months processed
+2026-02-07 01:24:42,739 - INFO - Green 2025: 11/12 months processed
+2026-02-07 01:24:42,740 - INFO - ETL             PASS
+2026-02-07 01:24:42,741 - INFO - ============================================================
+2026-02-07 01:24:42,742 - INFO - STEP 3: DATA ANALYSIS
+2026-02-07 01:24:42,743 - INFO - ============================================================
+2026-02-07 01:24:43,156 - INFO - Aggregating data for visualization
+2026-02-07 01:24:43,156 - INFO - Analyzing border effect
+2026-02-07 01:24:54,757 - INFO - Analyzing congestion velocity
+2026-02-07 01:24:59,029 - INFO - Analyzing tip crowding out effect
+2026-02-07 01:25:00,832 - INFO - Analyzing traffic flow for 2025
+2026-02-07 01:25:01,973 - INFO - Analyzing traffic flow for 2024
+2026-02-07 01:25:03,230 - INFO - Analyzing surcharge compliance
+2026-02-07 01:25:07,857 - INFO - Comparing trip volumes Q1 2024 vs Q1 2025
+2026-02-07 01:25:08,516 - INFO - Aggregation complete
+2026-02-07 01:25:08,516 - INFO - Analysis completed
+2026-02-07 01:25:08,517 - INFO - ANALYSIS        PASS
+2026-02-07 01:25:08,517 - INFO - ============================================================
+2026-02-07 01:25:08,518 - INFO - STEP 4: VISUALIZATION
+2026-02-07 01:25:08,518 - INFO - ============================================================
+2026-02-07 01:25:10,878 - INFO - Loaded aggregated data
+2026-02-07 01:25:11,142 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-07 01:25:11,145 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-02-07 01:25:11,428 - INFO - Created demo visualizations
+2026-02-07 01:25:11,428 - INFO - VISUALIZATION   PASS
+2026-02-07 01:25:11,429 - INFO - ============================================================
+2026-02-07 01:25:11,429 - INFO - STEP 5: REPORT GENERATION
+2026-02-07 01:25:11,430 - INFO - ============================================================
+2026-02-07 01:25:11,431 - INFO - Created report
+2026-02-07 01:25:11,432 - INFO - REPORT          PASS
+2026-02-07 01:25:11,432 - INFO - ============================================================
+2026-02-07 01:25:11,432 - INFO - PIPELINE SUMMARY
+2026-02-07 01:25:11,433 - INFO - ============================================================
+2026-02-07 01:25:11,433 - INFO - SCRAPING        PASS
+2026-02-07 01:25:11,434 - INFO - ETL             PASS
+2026-02-07 01:25:11,434 - INFO - ANALYSIS        PASS
+2026-02-07 01:25:11,435 - INFO - VISUALIZATION   PASS
+2026-02-07 01:25:11,435 - INFO - REPORT          PASS
+2026-02-07 01:25:11,435 - INFO - ------------------------------------------------------------
+2026-02-07 01:25:11,436 - INFO - Overall: 5/5 steps successful
+2026-02-07 01:25:11,436 - INFO - Pipeline completed with acceptable results
+2026-02-07 01:25:11,437 - INFO - 
+Next steps:
+2026-02-07 01:25:11,437 - INFO - 1. Run dashboard: streamlit run streamlit_app.py
+2026-02-07 01:25:11,437 - INFO - 2. Check outputs in outputs/ directory

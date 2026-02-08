@@ -1,0 +1,1559 @@
+2026-02-07 00:15:19,269 - INFO - ============================================================
+2026-02-07 00:15:19,270 - INFO - NYC CONGESTION PRICING AUDIT PIPELINE
+2026-02-07 00:15:19,270 - INFO - Start Time: 2026-02-07 00:15:19
+2026-02-07 00:15:19,271 - INFO - ============================================================
+2026-02-07 00:15:19,271 - INFO - ============================================================
+2026-02-07 00:15:19,272 - INFO - STEP 1: DATA SCRAPING
+2026-02-07 00:15:19,273 - INFO - ============================================================
+2026-02-07 00:15:19,273 - INFO - Starting TLC data scraping...
+2026-02-07 00:15:19,275 - INFO - 
+==================================================
+2026-02-07 00:15:19,276 - INFO - Scraping yellow taxi data
+2026-02-07 00:15:19,277 - INFO - ==================================================
+2026-02-07 00:15:20,492 - INFO - Found data for 2025-01
+2026-02-07 00:15:22,028 - INFO - Found data for 2025-02
+2026-02-07 00:15:23,509 - INFO - Found data for 2025-03
+2026-02-07 00:15:25,100 - INFO - Found data for 2025-04
+2026-02-07 00:15:26,637 - INFO - Found data for 2025-05
+2026-02-07 00:15:28,074 - INFO - Found data for 2025-06
+2026-02-07 00:15:29,612 - INFO - Found data for 2025-07
+2026-02-07 00:15:31,148 - INFO - Found data for 2025-08
+2026-02-07 00:15:32,678 - INFO - Found data for 2025-09
+2026-02-07 00:15:34,219 - INFO - Found data for 2025-10
+2026-02-07 00:15:35,750 - INFO - Found data for 2025-11
+2026-02-07 00:15:37,491 - WARNING - No data for 2025-12 (HTTP 403)
+2026-02-07 00:15:38,000 - INFO - Found 11 available months for 2025
+2026-02-07 00:22:15,006 - INFO - Downloaded yellow_2025_03.parquet (66.7 MB)
+2026-02-07 00:22:44,565 - INFO - Downloaded yellow_2025_02.parquet (57.5 MB)
+2026-02-07 00:22:50,755 - INFO - Downloaded yellow_2025_04.parquet (64.2 MB)
+2026-02-07 00:23:01,797 - INFO - Downloaded yellow_2025_01.parquet (56.4 MB)
+2026-02-07 00:29:05,281 - INFO - Downloaded yellow_2025_08.parquet (59.4 MB)
+2026-02-07 00:29:30,539 - INFO - Downloaded yellow_2025_07.parquet (63.8 MB)
+2026-02-07 00:30:05,103 - INFO - Downloaded yellow_2025_06.parquet (70.1 MB)
+2026-02-07 00:31:08,889 - INFO - Downloaded yellow_2025_05.parquet (74.2 MB)
+2026-02-07 00:35:14,929 - INFO - Downloaded yellow_2025_09.parquet (69.1 MB)
+2026-02-07 00:35:16,098 - INFO - Downloaded yellow_2025_11.parquet (67.8 MB)
+2026-02-07 00:35:32,319 - INFO - Downloaded yellow_2025_10.parquet (71.8 MB)
+2026-02-07 00:35:32,331 - INFO - Download complete: 100.0% success rate
+2026-02-07 00:35:33,448 - INFO - Found data for 2024-01
+2026-02-07 00:35:34,896 - INFO - Found data for 2024-02
+2026-02-07 00:35:36,390 - INFO - Found data for 2024-03
+2026-02-07 00:35:37,866 - INFO - Found data for 2024-04
+2026-02-07 00:35:39,602 - INFO - Found data for 2024-05
+2026-02-07 00:35:41,233 - INFO - Found data for 2024-06
+2026-02-07 00:35:42,868 - INFO - Found data for 2024-07
+2026-02-07 00:35:45,201 - INFO - Found data for 2024-08
+2026-02-07 00:35:46,654 - INFO - Found data for 2024-09
+2026-02-07 00:35:48,087 - INFO - Found data for 2024-10
+2026-02-07 00:35:49,628 - INFO - Found data for 2024-11
+2026-02-07 00:35:51,163 - INFO - Found data for 2024-12
+2026-02-07 00:35:51,669 - INFO - Found 12 available months for 2024
+2026-02-07 00:40:58,450 - INFO - Downloaded yellow_2024_01.parquet (47.6 MB)
+2026-02-07 00:41:11,328 - INFO - Downloaded yellow_2024_02.parquet (48.0 MB)
+2026-02-07 00:42:14,858 - INFO - Downloaded yellow_2024_04.parquet (56.4 MB)
+2026-02-07 00:42:39,786 - INFO - Downloaded yellow_2024_03.parquet (57.3 MB)
+2026-02-07 00:47:40,551 - INFO - Downloaded yellow_2024_05.parquet (59.7 MB)
+2026-02-07 00:47:57,192 - INFO - Downloaded yellow_2024_06.parquet (57.1 MB)
+2026-02-07 00:48:36,518 - INFO - Downloaded yellow_2024_07.parquet (49.9 MB)
+2026-02-07 00:48:43,096 - INFO - Downloaded yellow_2024_08.parquet (48.7 MB)
+2026-02-07 00:54:05,324 - INFO - Downloaded yellow_2024_11.parquet (57.8 MB)
+2026-02-07 00:54:13,109 - INFO - Downloaded yellow_2024_09.parquet (58.3 MB)
+2026-02-07 00:54:24,272 - INFO - Downloaded yellow_2024_10.parquet (61.4 MB)
+2026-02-07 00:54:38,336 - INFO - Downloaded yellow_2024_12.parquet (58.7 MB)
+2026-02-07 00:54:38,353 - INFO - Download complete: 100.0% success rate
+2026-02-07 00:54:41,119 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_01.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:41,244 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_02.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:41,386 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_03.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:41,528 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_04.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:41,656 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_05.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:41,847 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_06.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:41,995 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_07.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:42,148 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_08.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:42,340 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_09.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:42,471 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_10.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:42,598 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_11.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:42,744 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_12.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:42,860 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_01.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:43,010 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_02.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:43,186 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_03.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:43,375 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_04.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:43,507 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_05.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:43,674 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_06.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:43,829 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_07.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:43,964 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_08.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:44,106 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_09.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:44,260 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_10.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:44,424 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_11.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:54:44,424 - INFO - Valid files: 0, Invalid: 23
+2026-02-07 00:54:44,425 - INFO - 
+==================================================
+2026-02-07 00:54:44,425 - INFO - Scraping green taxi data
+2026-02-07 00:54:44,426 - INFO - ==================================================
+2026-02-07 00:54:45,971 - INFO - Found data for 2025-01
+2026-02-07 00:54:48,114 - INFO - Found data for 2025-02
+2026-02-07 00:54:50,355 - INFO - Found data for 2025-03
+2026-02-07 00:54:52,403 - INFO - Found data for 2025-04
+2026-02-07 00:54:54,354 - INFO - Found data for 2025-05
+2026-02-07 00:54:56,151 - INFO - Found data for 2025-06
+2026-02-07 00:54:58,195 - INFO - Found data for 2025-07
+2026-02-07 00:55:00,659 - INFO - Found data for 2025-08
+2026-02-07 00:55:03,253 - INFO - Found data for 2025-09
+2026-02-07 00:55:05,315 - INFO - Found data for 2025-10
+2026-02-07 00:55:07,366 - INFO - Found data for 2025-11
+2026-02-07 00:55:09,548 - WARNING - No data for 2025-12 (HTTP 403)
+2026-02-07 00:55:10,052 - INFO - Found 11 available months for 2025
+2026-02-07 00:55:18,481 - INFO - Downloaded green_2025_01.parquet (1.1 MB)
+2026-02-07 00:55:18,868 - INFO - Downloaded green_2025_02.parquet (1.1 MB)
+2026-02-07 00:55:19,080 - INFO - Downloaded green_2025_04.parquet (1.2 MB)
+2026-02-07 00:55:19,223 - INFO - Downloaded green_2025_03.parquet (1.2 MB)
+2026-02-07 00:55:23,840 - INFO - Downloaded green_2025_06.parquet (1.2 MB)
+2026-02-07 00:55:27,617 - INFO - Downloaded green_2025_07.parquet (1.1 MB)
+2026-02-07 00:55:27,682 - INFO - Downloaded green_2025_08.parquet (1.1 MB)
+2026-02-07 00:55:28,759 - INFO - Downloaded green_2025_05.parquet (1.3 MB)
+2026-02-07 00:55:32,440 - INFO - Downloaded green_2025_11.parquet (1.1 MB)
+2026-02-07 00:55:34,347 - INFO - Downloaded green_2025_09.parquet (1.2 MB)
+2026-02-07 00:55:37,950 - INFO - Downloaded green_2025_10.parquet (1.1 MB)
+2026-02-07 00:55:37,962 - INFO - Download complete: 100.0% success rate
+2026-02-07 00:55:39,562 - INFO - Found data for 2024-01
+2026-02-07 00:55:41,644 - INFO - Found data for 2024-02
+2026-02-07 00:55:43,796 - INFO - Found data for 2024-03
+2026-02-07 00:55:45,979 - INFO - Found data for 2024-04
+2026-02-07 00:55:48,018 - INFO - Found data for 2024-05
+2026-02-07 00:55:50,064 - INFO - Found data for 2024-06
+2026-02-07 00:55:52,006 - INFO - Found data for 2024-07
+2026-02-07 00:55:54,417 - INFO - Found data for 2024-08
+2026-02-07 00:55:56,504 - INFO - Found data for 2024-09
+2026-02-07 00:55:58,460 - INFO - Found data for 2024-10
+2026-02-07 00:56:00,422 - INFO - Found data for 2024-11
+2026-02-07 00:56:02,366 - INFO - Found data for 2024-12
+2026-02-07 00:56:02,872 - INFO - Found 12 available months for 2024
+2026-02-07 00:56:12,861 - INFO - Downloaded green_2024_04.parquet (1.3 MB)
+2026-02-07 00:56:12,927 - INFO - Downloaded green_2024_02.parquet (1.2 MB)
+2026-02-07 00:56:13,010 - INFO - Downloaded green_2024_03.parquet (1.3 MB)
+2026-02-07 00:56:13,028 - INFO - Downloaded green_2024_01.parquet (1.3 MB)
+2026-02-07 00:56:23,133 - INFO - Downloaded green_2024_08.parquet (1.2 MB)
+2026-02-07 00:56:23,382 - INFO - Downloaded green_2024_05.parquet (1.4 MB)
+2026-02-07 00:56:23,516 - INFO - Downloaded green_2024_07.parquet (1.2 MB)
+2026-02-07 00:56:23,549 - INFO - Downloaded green_2024_06.parquet (1.3 MB)
+2026-02-07 00:56:28,157 - INFO - Downloaded green_2024_09.parquet (1.3 MB)
+2026-02-07 00:56:32,065 - INFO - Downloaded green_2024_10.parquet (1.3 MB)
+2026-02-07 00:56:32,337 - INFO - Downloaded green_2024_11.parquet (1.2 MB)
+2026-02-07 00:56:32,833 - INFO - Downloaded green_2024_12.parquet (1.3 MB)
+2026-02-07 00:56:32,843 - INFO - Download complete: 100.0% success rate
+2026-02-07 00:56:34,442 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_01.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,476 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_02.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,511 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_03.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,550 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_04.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,592 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_05.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,636 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_06.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,675 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_07.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,710 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_08.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,746 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_09.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,780 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_10.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,815 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_11.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,850 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_12.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,884 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_01.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,920 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_02.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,955 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_03.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:34,990 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_04.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:35,024 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_05.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:35,056 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_06.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:35,087 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_07.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:35,127 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_08.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:35,159 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_09.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:35,190 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_10.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:35,222 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_11.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 00:56:35,223 - INFO - Valid files: 0, Invalid: 23
+2026-02-07 00:56:35,224 - INFO - 
+==================================================
+2026-02-07 00:56:35,224 - INFO - SCRAPING SUMMARY
+2026-02-07 00:56:35,225 - INFO - ==================================================
+2026-02-07 00:56:35,226 - INFO - 
+Yellow Taxis:
+2026-02-07 00:56:35,321 - INFO -   Valid files: 0
+2026-02-07 00:56:35,322 - INFO -   Invalid files: 23
+2026-02-07 00:56:35,322 - INFO - 
+Green Taxis:
+2026-02-07 00:56:35,340 - INFO -   Valid files: 0
+2026-02-07 00:56:35,341 - INFO -   Invalid files: 23
+2026-02-07 00:56:35,342 - INFO - Scraping completed successfully
+2026-02-07 00:56:35,343 - INFO - ============================================================
+2026-02-07 00:56:35,343 - INFO - STEP 2: ETL PROCESSING
+2026-02-07 00:56:35,344 - INFO - ============================================================
+2026-02-07 00:56:35,346 - INFO - Processing yellow 2024-01
+2026-02-07 00:56:35,546 - INFO - Loaded yellow_2024_01.parquet: dask rows
+2026-02-07 00:56:35,613 - ERROR - ETL processing failed: Trying to convert <dask_expr.expr.Scalar: expr=((Assign(frame=Assign(frame=Assign(frame=(RenameFrame(frame=ReadParquetFSSpec(dbafcf3), columns={'tpep_pickup_datetime': 'pickup_time', 'tpep_dropoff_datetime': 'dropoff_time', 'PULocationID': 'pickup_loc', 'DOLocationID': 'dropoff_loc', 'fare_amount': 'fare', 'congestion_surcharge': 'congestion_surcharge'}))[['pickup_time', 'dropoff_time', 'pickup_loc', 'dropoff_loc', 'trip_distance', 'fare', 'total_amount', 'congestion_surcharge']]))))['speed_mph'] > 65).any(), dtype=bool> to a boolean value. Because Dask objects are lazily evaluated, they cannot be converted to a boolean value or used in boolean conditions like if statements. Try calling .compute() to force computation prior to converting to a boolean value or using in a conditional statement.
+2026-02-07 00:56:35,614 - INFO - ============================================================
+2026-02-07 00:56:35,615 - INFO - STEP 3: DATA ANALYSIS
+2026-02-07 00:56:35,615 - INFO - ============================================================
+2026-02-07 00:56:35,617 - INFO - Aggregating data for visualization
+2026-02-07 00:56:35,617 - INFO - Analyzing border effect
+2026-02-07 00:56:35,620 - WARNING - No processed files found for yellow 2024
+2026-02-07 00:56:35,621 - WARNING - No processed files found for yellow 2025
+2026-02-07 00:56:35,623 - WARNING - No processed files found for green 2024
+2026-02-07 00:56:35,625 - WARNING - No processed files found for green 2025
+2026-02-07 00:56:35,625 - INFO - Analyzing congestion velocity
+2026-02-07 00:56:35,627 - WARNING - No processed files found for yellow 2024
+2026-02-07 00:56:35,628 - WARNING - No processed files found for green 2024
+2026-02-07 00:56:35,629 - WARNING - No processed files found for yellow 2025
+2026-02-07 00:56:35,630 - WARNING - No processed files found for green 2025
+2026-02-07 00:56:35,631 - INFO - Analyzing tip crowding out effect
+2026-02-07 00:56:35,633 - WARNING - No processed files found for yellow 2024
+2026-02-07 00:56:35,634 - WARNING - No processed files found for yellow 2025
+2026-02-07 00:56:35,635 - WARNING - No processed files found for green 2024
+2026-02-07 00:56:35,636 - WARNING - No processed files found for green 2025
+2026-02-07 00:56:35,637 - INFO - Analyzing traffic flow for 2025
+2026-02-07 00:56:35,638 - WARNING - No processed files found for yellow 2025
+2026-02-07 00:56:35,640 - WARNING - No processed files found for green 2025
+2026-02-07 00:56:35,640 - INFO - Analyzing traffic flow for 2024
+2026-02-07 00:56:35,642 - WARNING - No processed files found for yellow 2024
+2026-02-07 00:56:35,643 - WARNING - No processed files found for green 2024
+2026-02-07 00:56:35,643 - INFO - Analyzing surcharge compliance
+2026-02-07 00:56:35,645 - WARNING - No processed files found for yellow 2025
+2026-02-07 00:56:35,646 - WARNING - No processed files found for green 2025
+2026-02-07 00:56:35,647 - INFO - Comparing trip volumes Q1 2024 vs Q1 2025
+2026-02-07 00:56:35,648 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\yellow_2024_01.parquet
+2026-02-07 00:56:35,649 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\yellow_2025_01.parquet
+2026-02-07 00:56:35,650 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\yellow_2024_02.parquet
+2026-02-07 00:56:35,651 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\yellow_2025_02.parquet
+2026-02-07 00:56:35,652 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\yellow_2024_03.parquet
+2026-02-07 00:56:35,652 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\yellow_2025_03.parquet
+2026-02-07 00:56:35,654 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\green_2024_01.parquet
+2026-02-07 00:56:35,655 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\green_2025_01.parquet
+2026-02-07 00:56:35,656 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\green_2024_02.parquet
+2026-02-07 00:56:35,657 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\green_2025_02.parquet
+2026-02-07 00:56:35,657 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\green_2024_03.parquet
+2026-02-07 00:56:35,658 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\green_2025_03.parquet
+2026-02-07 00:56:35,664 - INFO - Aggregation complete
+2026-02-07 00:56:35,665 - INFO - Analysis completed successfully
+2026-02-07 00:56:35,665 - INFO - ============================================================
+2026-02-07 00:56:35,666 - INFO - STEP 4: WEATHER ANALYSIS
+2026-02-07 00:56:35,667 - INFO - ============================================================
+2026-02-07 00:56:35,669 - INFO - Starting weather impact analysis
+2026-02-07 00:56:35,669 - INFO - Calculating rain elasticity for 2025
+2026-02-07 00:56:35,670 - INFO - Fetching weather data for 2025
+2026-02-07 00:56:37,393 - INFO - Fetched 365 days of weather data
+2026-02-07 00:56:37,431 - ERROR - Weather analysis failed: Non-relative patterns are unsupported
+2026-02-07 00:56:37,432 - INFO - ============================================================
+2026-02-07 00:56:37,432 - INFO - STEP 5: VISUALIZATION
+2026-02-07 00:56:37,433 - INFO - ============================================================
+2026-02-07 00:56:37,475 - INFO - Loaded aggregated data
+2026-02-07 00:56:37,476 - INFO - Creating all visualizations
+2026-02-07 00:56:37,476 - INFO - Creating border effect map
+2026-02-07 00:56:37,479 - INFO - Downloading taxi zone shapefile...
+2026-02-07 00:56:43,888 - INFO - Border effect map saved
+2026-02-07 00:56:43,889 - INFO - Creating velocity heatmaps
+2026-02-07 00:56:43,890 - ERROR - Visualization failed: 'yellow'
+2026-02-07 00:56:43,891 - INFO - ============================================================
+2026-02-07 00:56:43,891 - INFO - STEP 6: REPORT GENERATION
+2026-02-07 00:56:43,892 - INFO - ============================================================
+2026-02-07 00:56:43,892 - INFO - Starting audit report generation
+2026-02-07 00:56:43,894 - INFO - Analysis data loaded
+2026-02-07 00:56:43,895 - INFO - Generating PDF audit report
+2026-02-07 00:56:43,904 - ERROR - Error generating audit report: 'latin-1' codec can't encode character '\u2022' in position 587: ordinal not in range(256)
+2026-02-07 00:56:43,905 - WARNING - Report generation had issues
+2026-02-07 00:56:43,905 - INFO - ============================================================
+2026-02-07 00:56:43,906 - INFO - STEP 7: DASHBOARD DEPLOYMENT
+2026-02-07 00:56:43,906 - INFO - ============================================================
+2026-02-07 00:56:43,907 - INFO - Dashboard is ready to run with: streamlit run streamlit_app.py
+2026-02-07 00:56:43,908 - INFO - To deploy the dashboard, run:
+2026-02-07 00:56:43,908 - INFO -   streamlit run streamlit_app.py
+2026-02-07 00:56:43,909 - INFO - ============================================================
+2026-02-07 00:56:43,910 - INFO - PIPELINE EXECUTION SUMMARY
+2026-02-07 00:56:43,910 - INFO - ============================================================
+2026-02-07 00:56:43,947 - INFO - ------------------------------------------------------------
+2026-02-07 00:56:43,948 - INFO - Overall: 3/7 steps successful
+2026-02-07 00:56:43,948 - ERROR - Pipeline failed
+2026-02-07 01:12:03,653 - INFO - ============================================================
+2026-02-07 01:12:03,654 - INFO - NYC CONGESTION PRICING AUDIT PIPELINE
+2026-02-07 01:12:03,654 - INFO - Start Time: 2026-02-07 01:12:03
+2026-02-07 01:12:03,654 - INFO - ============================================================
+2026-02-07 01:12:03,655 - INFO - ============================================================
+2026-02-07 01:12:03,655 - INFO - STEP 1: DATA SCRAPING
+2026-02-07 01:12:03,655 - INFO - ============================================================
+2026-02-07 01:12:03,656 - INFO - Starting TLC data scraping...
+2026-02-07 01:12:03,658 - INFO - 
+==================================================
+2026-02-07 01:12:03,658 - INFO - Scraping yellow taxi data
+2026-02-07 01:12:03,658 - INFO - ==================================================
+2026-02-07 01:12:04,818 - INFO - Found data for 2025-01
+2026-02-07 01:12:06,465 - INFO - Found data for 2025-02
+2026-02-07 01:12:08,000 - INFO - Found data for 2025-03
+2026-02-07 01:12:09,636 - INFO - Found data for 2025-04
+2026-02-07 01:12:11,380 - INFO - Found data for 2025-05
+2026-02-07 01:12:13,066 - INFO - Found data for 2025-06
+2026-02-07 01:12:14,654 - INFO - Found data for 2025-07
+2026-02-07 01:12:16,293 - INFO - Found data for 2025-08
+2026-02-07 01:12:17,828 - INFO - Found data for 2025-09
+2026-02-07 01:12:19,445 - INFO - Found data for 2025-10
+2026-02-07 01:12:20,908 - INFO - Found data for 2025-11
+2026-02-07 01:12:22,690 - WARNING - No data for 2025-12 (HTTP 403)
+2026-02-07 01:12:23,195 - INFO - Found 11 available months for 2025
+2026-02-07 01:12:23,198 - INFO - Skipping yellow_2025_01.parquet - already exists
+2026-02-07 01:12:23,200 - INFO - Skipping yellow_2025_02.parquet - already exists
+2026-02-07 01:12:23,200 - INFO - Skipping yellow_2025_03.parquet - already exists
+2026-02-07 01:12:23,202 - INFO - Skipping yellow_2025_04.parquet - already exists
+2026-02-07 01:12:23,203 - INFO - Skipping yellow_2025_06.parquet - already exists
+2026-02-07 01:12:23,203 - INFO - Skipping yellow_2025_05.parquet - already exists
+2026-02-07 01:12:23,206 - INFO - Skipping yellow_2025_07.parquet - already exists
+2026-02-07 01:12:23,206 - INFO - Skipping yellow_2025_09.parquet - already exists
+2026-02-07 01:12:23,207 - INFO - Skipping yellow_2025_08.parquet - already exists
+2026-02-07 01:12:23,208 - INFO - Skipping yellow_2025_10.parquet - already exists
+2026-02-07 01:12:23,209 - INFO - Skipping yellow_2025_11.parquet - already exists
+2026-02-07 01:12:23,220 - INFO - Download complete: 100.0% success rate
+2026-02-07 01:12:24,175 - INFO - Found data for 2024-01
+2026-02-07 01:12:25,826 - INFO - Found data for 2024-02
+2026-02-07 01:12:27,269 - INFO - Found data for 2024-03
+2026-02-07 01:12:28,783 - INFO - Found data for 2024-04
+2026-02-07 01:12:30,329 - INFO - Found data for 2024-05
+2026-02-07 01:12:32,070 - INFO - Found data for 2024-06
+2026-02-07 01:12:33,664 - INFO - Found data for 2024-07
+2026-02-07 01:12:35,135 - INFO - Found data for 2024-08
+2026-02-07 01:12:36,671 - INFO - Found data for 2024-09
+2026-02-07 01:12:38,206 - INFO - Found data for 2024-10
+2026-02-07 01:12:39,547 - INFO - Found data for 2024-11
+2026-02-07 01:12:41,021 - INFO - Found data for 2024-12
+2026-02-07 01:12:41,525 - INFO - Found 12 available months for 2024
+2026-02-07 01:12:41,528 - INFO - Skipping yellow_2024_01.parquet - already exists
+2026-02-07 01:12:41,528 - INFO - Skipping yellow_2024_02.parquet - already exists
+2026-02-07 01:12:41,530 - INFO - Skipping yellow_2024_03.parquet - already exists
+2026-02-07 01:12:41,531 - INFO - Skipping yellow_2024_04.parquet - already exists
+2026-02-07 01:12:41,532 - INFO - Skipping yellow_2024_05.parquet - already exists
+2026-02-07 01:12:41,532 - INFO - Skipping yellow_2024_06.parquet - already exists
+2026-02-07 01:12:41,532 - INFO - Skipping yellow_2024_07.parquet - already exists
+2026-02-07 01:12:41,533 - INFO - Skipping yellow_2024_08.parquet - already exists
+2026-02-07 01:12:41,535 - INFO - Skipping yellow_2024_09.parquet - already exists
+2026-02-07 01:12:41,537 - INFO - Skipping yellow_2024_10.parquet - already exists
+2026-02-07 01:12:41,538 - INFO - Skipping yellow_2024_11.parquet - already exists
+2026-02-07 01:12:41,538 - INFO - Skipping yellow_2024_12.parquet - already exists
+2026-02-07 01:12:41,544 - INFO - Download complete: 100.0% success rate
+2026-02-07 01:12:42,897 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_01.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:42,981 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_02.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:43,062 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_03.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:43,126 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_04.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:43,210 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_05.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:43,291 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_06.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:43,380 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_07.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:43,469 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_08.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:43,570 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_09.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:43,668 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_10.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:43,742 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_11.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:43,834 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024_12.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:43,910 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_01.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:43,984 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_02.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:44,073 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_03.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:44,159 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_04.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:44,253 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_05.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:44,325 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_06.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:44,401 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_07.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:44,496 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_08.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:44,581 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_09.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:44,668 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_10.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:44,760 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2025_11.parquet: ['tpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:12:44,760 - INFO - Valid files: 0, Invalid: 23
+2026-02-07 01:12:44,761 - INFO - 
+==================================================
+2026-02-07 01:12:44,761 - INFO - Scraping green taxi data
+2026-02-07 01:12:44,761 - INFO - ==================================================
+2026-02-07 01:12:45,780 - INFO - Found data for 2025-01
+2026-02-07 01:12:47,322 - INFO - Found data for 2025-02
+2026-02-07 01:12:48,857 - INFO - Found data for 2025-03
+2026-02-07 01:12:50,395 - INFO - Found data for 2025-04
+2026-02-07 01:12:51,928 - INFO - Found data for 2025-05
+2026-02-07 01:12:53,469 - INFO - Found data for 2025-06
+2026-02-07 01:12:55,003 - INFO - Found data for 2025-07
+2026-02-07 01:12:56,538 - INFO - Found data for 2025-08
+2026-02-07 01:12:58,076 - INFO - Found data for 2025-09
+2026-02-07 01:12:59,609 - INFO - Found data for 2025-10
+2026-02-07 01:13:01,144 - INFO - Found data for 2025-11
+2026-02-07 01:13:02,942 - WARNING - No data for 2025-12 (HTTP 403)
+2026-02-07 01:13:03,448 - INFO - Found 11 available months for 2025
+2026-02-07 01:13:03,451 - INFO - Skipping green_2025_01.parquet - already exists
+2026-02-07 01:13:03,452 - INFO - Skipping green_2025_02.parquet - already exists
+2026-02-07 01:13:03,453 - INFO - Skipping green_2025_03.parquet - already exists
+2026-02-07 01:13:03,455 - INFO - Skipping green_2025_04.parquet - already exists
+2026-02-07 01:13:03,455 - INFO - Skipping green_2025_06.parquet - already exists
+2026-02-07 01:13:03,457 - INFO - Skipping green_2025_05.parquet - already exists
+2026-02-07 01:13:03,458 - INFO - Skipping green_2025_07.parquet - already exists
+2026-02-07 01:13:03,459 - INFO - Skipping green_2025_08.parquet - already exists
+2026-02-07 01:13:03,460 - INFO - Skipping green_2025_09.parquet - already exists
+2026-02-07 01:13:03,462 - INFO - Skipping green_2025_10.parquet - already exists
+2026-02-07 01:13:03,463 - INFO - Skipping green_2025_11.parquet - already exists
+2026-02-07 01:13:03,470 - INFO - Download complete: 100.0% success rate
+2026-02-07 01:13:04,421 - INFO - Found data for 2024-01
+2026-02-07 01:13:05,856 - INFO - Found data for 2024-02
+2026-02-07 01:13:07,390 - INFO - Found data for 2024-03
+2026-02-07 01:13:09,029 - INFO - Found data for 2024-04
+2026-02-07 01:13:10,563 - INFO - Found data for 2024-05
+2026-02-07 01:13:12,105 - INFO - Found data for 2024-06
+2026-02-07 01:13:13,640 - INFO - Found data for 2024-07
+2026-02-07 01:13:15,179 - INFO - Found data for 2024-08
+2026-02-07 01:13:16,912 - INFO - Found data for 2024-09
+2026-02-07 01:13:18,447 - INFO - Found data for 2024-10
+2026-02-07 01:13:19,843 - INFO - Found data for 2024-11
+2026-02-07 01:13:21,317 - INFO - Found data for 2024-12
+2026-02-07 01:13:21,822 - INFO - Found 12 available months for 2024
+2026-02-07 01:13:21,825 - INFO - Skipping green_2024_01.parquet - already exists
+2026-02-07 01:13:21,827 - INFO - Skipping green_2024_02.parquet - already exists
+2026-02-07 01:13:21,828 - INFO - Skipping green_2024_03.parquet - already exists
+2026-02-07 01:13:21,829 - INFO - Skipping green_2024_04.parquet - already exists
+2026-02-07 01:13:21,830 - INFO - Skipping green_2024_05.parquet - already exists
+2026-02-07 01:13:21,830 - INFO - Skipping green_2024_06.parquet - already exists
+2026-02-07 01:13:21,833 - INFO - Skipping green_2024_09.parquet - already exists
+2026-02-07 01:13:21,834 - INFO - Skipping green_2024_08.parquet - already exists
+2026-02-07 01:13:21,834 - INFO - Skipping green_2024_07.parquet - already exists
+2026-02-07 01:13:21,836 - INFO - Skipping green_2024_10.parquet - already exists
+2026-02-07 01:13:21,837 - INFO - Skipping green_2024_11.parquet - already exists
+2026-02-07 01:13:21,838 - INFO - Skipping green_2024_12.parquet - already exists
+2026-02-07 01:13:21,845 - INFO - Download complete: 100.0% success rate
+2026-02-07 01:13:23,012 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_01.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,021 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_02.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,031 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_03.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,042 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_04.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,054 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_05.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,067 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_06.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,078 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_07.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,088 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_08.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,100 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_09.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,111 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_10.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,123 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_11.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,134 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024_12.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,145 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_01.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,156 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_02.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,169 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_03.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,181 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_04.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,196 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_05.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,207 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_06.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,219 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_07.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,230 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_08.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,242 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_09.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,254 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_10.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,265 - WARNING - Missing columns in C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2025_11.parquet: ['lpep_dropoff_datetime', 'PULocationID', 'DOLocationID', 'trip_distance', 'fare_amount', 'total_amount', 'congestion_surcharge']
+2026-02-07 01:13:23,266 - INFO - Valid files: 0, Invalid: 23
+2026-02-07 01:13:23,266 - INFO - 
+==================================================
+2026-02-07 01:13:23,267 - INFO - SCRAPING SUMMARY
+2026-02-07 01:13:23,268 - INFO - ==================================================
+2026-02-07 01:13:23,269 - INFO - 
+Yellow Taxis:
+2026-02-07 01:13:23,300 - INFO -   Valid files: 0
+2026-02-07 01:13:23,301 - INFO -   Invalid files: 23
+2026-02-07 01:13:23,302 - INFO - 
+Green Taxis:
+2026-02-07 01:13:23,325 - INFO -   Valid files: 0
+2026-02-07 01:13:23,326 - INFO -   Invalid files: 23
+2026-02-07 01:13:23,327 - INFO - Scraping completed successfully
+2026-02-07 01:13:23,327 - INFO - ============================================================
+2026-02-07 01:13:23,328 - INFO - STEP 2: ETL PROCESSING
+2026-02-07 01:13:23,329 - INFO - ============================================================
+2026-02-07 01:13:23,331 - INFO - Processing yellow 2024-01
+2026-02-07 01:13:23,381 - INFO - Loaded yellow_2024_01.parquet: dask rows
+2026-02-07 01:13:23,424 - ERROR - ETL processing failed: Trying to convert <dask_expr.expr.Scalar: expr=((Assign(frame=Assign(frame=Assign(frame=(RenameFrame(frame=ReadParquetFSSpec(cd70850), columns={'tpep_pickup_datetime': 'pickup_time', 'tpep_dropoff_datetime': 'dropoff_time', 'PULocationID': 'pickup_loc', 'DOLocationID': 'dropoff_loc', 'fare_amount': 'fare', 'congestion_surcharge': 'congestion_surcharge'}))[['pickup_time', 'dropoff_time', 'pickup_loc', 'dropoff_loc', 'trip_distance', 'fare', 'total_amount', 'congestion_surcharge']]))))['speed_mph'] > 65).any(), dtype=bool> to a boolean value. Because Dask objects are lazily evaluated, they cannot be converted to a boolean value or used in boolean conditions like if statements. Try calling .compute() to force computation prior to converting to a boolean value or using in a conditional statement.
+2026-02-07 01:13:23,425 - INFO - ============================================================
+2026-02-07 01:13:23,426 - INFO - STEP 3: DATA ANALYSIS
+2026-02-07 01:13:23,426 - INFO - ============================================================
+2026-02-07 01:13:23,428 - INFO - Aggregating data for visualization
+2026-02-07 01:13:23,428 - INFO - Analyzing border effect
+2026-02-07 01:13:23,430 - WARNING - No processed files found for yellow 2024
+2026-02-07 01:13:23,432 - WARNING - No processed files found for yellow 2025
+2026-02-07 01:13:23,434 - WARNING - No processed files found for green 2024
+2026-02-07 01:13:23,436 - WARNING - No processed files found for green 2025
+2026-02-07 01:13:23,436 - INFO - Analyzing congestion velocity
+2026-02-07 01:13:23,438 - WARNING - No processed files found for yellow 2024
+2026-02-07 01:13:23,439 - WARNING - No processed files found for green 2024
+2026-02-07 01:13:23,440 - WARNING - No processed files found for yellow 2025
+2026-02-07 01:13:23,442 - WARNING - No processed files found for green 2025
+2026-02-07 01:13:23,443 - INFO - Analyzing tip crowding out effect
+2026-02-07 01:13:23,444 - WARNING - No processed files found for yellow 2024
+2026-02-07 01:13:23,446 - WARNING - No processed files found for yellow 2025
+2026-02-07 01:13:23,447 - WARNING - No processed files found for green 2024
+2026-02-07 01:13:23,448 - WARNING - No processed files found for green 2025
+2026-02-07 01:13:23,449 - INFO - Analyzing traffic flow for 2025
+2026-02-07 01:13:23,451 - WARNING - No processed files found for yellow 2025
+2026-02-07 01:13:23,452 - WARNING - No processed files found for green 2025
+2026-02-07 01:13:23,453 - INFO - Analyzing traffic flow for 2024
+2026-02-07 01:13:23,454 - WARNING - No processed files found for yellow 2024
+2026-02-07 01:13:23,456 - WARNING - No processed files found for green 2024
+2026-02-07 01:13:23,457 - INFO - Analyzing surcharge compliance
+2026-02-07 01:13:23,459 - WARNING - No processed files found for yellow 2025
+2026-02-07 01:13:23,460 - WARNING - No processed files found for green 2025
+2026-02-07 01:13:23,461 - INFO - Comparing trip volumes Q1 2024 vs Q1 2025
+2026-02-07 01:13:23,462 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\yellow_2024_01.parquet
+2026-02-07 01:13:23,463 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\yellow_2025_01.parquet
+2026-02-07 01:13:23,464 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\yellow_2024_02.parquet
+2026-02-07 01:13:23,465 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\yellow_2025_02.parquet
+2026-02-07 01:13:23,466 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\yellow_2024_03.parquet
+2026-02-07 01:13:23,467 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\yellow_2025_03.parquet
+2026-02-07 01:13:23,468 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\green_2024_01.parquet
+2026-02-07 01:13:23,469 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\green_2025_01.parquet
+2026-02-07 01:13:23,470 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\green_2024_02.parquet
+2026-02-07 01:13:23,471 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\green_2025_02.parquet
+2026-02-07 01:13:23,472 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\green_2024_03.parquet
+2026-02-07 01:13:23,473 - WARNING - Processed file not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\processed\green_2025_03.parquet
+2026-02-07 01:13:23,479 - INFO - Aggregation complete
+2026-02-07 01:13:23,479 - INFO - Analysis completed successfully
+2026-02-07 01:13:23,480 - INFO - ============================================================
+2026-02-07 01:13:23,481 - INFO - STEP 4: WEATHER ANALYSIS
+2026-02-07 01:13:23,481 - INFO - ============================================================
+2026-02-07 01:13:23,483 - INFO - Starting weather impact analysis
+2026-02-07 01:13:23,484 - INFO - Calculating rain elasticity for 2025
+2026-02-07 01:13:23,485 - INFO - Fetching weather data for 2025
+2026-02-07 01:13:24,911 - INFO - Fetched 365 days of weather data
+2026-02-07 01:13:24,928 - ERROR - Weather analysis failed: Non-relative patterns are unsupported
+2026-02-07 01:13:24,929 - INFO - ============================================================
+2026-02-07 01:13:24,930 - INFO - STEP 5: VISUALIZATION
+2026-02-07 01:13:24,930 - INFO - ============================================================
+2026-02-07 01:13:24,936 - INFO - Loaded aggregated data
+2026-02-07 01:13:24,936 - INFO - Creating all visualizations
+2026-02-07 01:13:24,937 - INFO - Creating border effect map
+2026-02-07 01:13:26,260 - INFO - Border effect map saved
+2026-02-07 01:13:26,261 - INFO - Creating velocity heatmaps
+2026-02-07 01:13:26,262 - ERROR - Visualization failed: 'yellow'
+2026-02-07 01:13:26,262 - INFO - ============================================================
+2026-02-07 01:13:26,263 - INFO - STEP 6: REPORT GENERATION
+2026-02-07 01:13:26,263 - INFO - ============================================================
+2026-02-07 01:13:26,263 - INFO - Starting audit report generation
+2026-02-07 01:13:26,264 - INFO - Analysis data loaded
+2026-02-07 01:13:26,265 - INFO - Generating PDF audit report
+2026-02-07 01:13:26,270 - ERROR - Error generating audit report: 'latin-1' codec can't encode character '\u2022' in position 587: ordinal not in range(256)
+2026-02-07 01:13:26,270 - WARNING - Report generation had issues
+2026-02-07 01:13:26,271 - INFO - ============================================================
+2026-02-07 01:13:26,271 - INFO - STEP 7: DASHBOARD DEPLOYMENT
+2026-02-07 01:13:26,271 - INFO - ============================================================
+2026-02-07 01:13:26,272 - INFO - Dashboard is ready to run with: streamlit run streamlit_app.py
+2026-02-07 01:13:26,272 - INFO - To deploy the dashboard, run:
+2026-02-07 01:13:26,273 - INFO -   streamlit run streamlit_app.py
+2026-02-07 01:13:26,273 - INFO - ============================================================
+2026-02-07 01:13:26,274 - INFO - PIPELINE EXECUTION SUMMARY
+2026-02-07 01:13:26,274 - INFO - ============================================================
+2026-02-07 01:13:26,297 - INFO - ------------------------------------------------------------
+2026-02-07 01:13:26,297 - INFO - Overall: 3/7 steps successful
+2026-02-07 01:13:26,298 - ERROR - Pipeline failed
+2026-02-07 14:10:33,553 - INFO - Starting TLC data scraping...
+2026-02-07 14:10:33,554 - INFO - 
+==================================================
+2026-02-07 14:10:33,554 - INFO - Scraping yellow taxi data
+2026-02-07 14:10:33,554 - INFO - ==================================================
+2026-02-07 14:10:33,555 - INFO - Scraping available months for yellow 2023
+2026-02-07 14:10:34,929 - INFO - Found data for 2023-01
+2026-02-07 14:10:34,930 - INFO - Found data for 2023-02
+2026-02-07 14:10:34,930 - INFO - Found data for 2023-03
+2026-02-07 14:10:34,930 - INFO - Found data for 2023-04
+2026-02-07 14:10:34,930 - INFO - Found data for 2023-06
+2026-02-07 14:10:34,931 - INFO - Found data for 2023-12
+2026-02-07 14:10:34,932 - INFO - Found 6 available months for 2023
+2026-02-07 14:13:40,988 - INFO - Starting TLC data scraping...
+2026-02-07 14:13:40,989 - INFO - 
+==================================================
+2026-02-07 14:13:40,989 - INFO - Scraping yellow taxi data
+2026-02-07 14:13:40,989 - INFO - ==================================================
+2026-02-07 14:13:40,990 - INFO - Scraping available months for yellow 2023
+2026-02-07 14:13:42,120 - INFO - Found data for 2023-01
+2026-02-07 14:13:42,120 - INFO - Found data for 2023-02
+2026-02-07 14:13:42,120 - INFO - Found data for 2023-03
+2026-02-07 14:13:42,120 - INFO - Found data for 2023-04
+2026-02-07 14:13:42,121 - INFO - Found data for 2023-06
+2026-02-07 14:13:42,121 - INFO - Found data for 2023-12
+2026-02-07 14:13:42,122 - INFO - Found 6 available months for 2023
+2026-02-07 14:13:42,123 - INFO - Skipping yellow_tripdata_2023-01.parquet - already exists
+2026-02-07 14:13:42,124 - INFO - Skipping yellow_tripdata_2023-02.parquet - already exists
+2026-02-07 14:13:42,125 - INFO - Skipping yellow_tripdata_2023-03.parquet - already exists
+2026-02-07 14:18:09,600 - INFO - Starting TLC data scraping...
+2026-02-07 14:18:09,601 - INFO - 
+==================================================
+2026-02-07 14:18:09,601 - INFO - Scraping yellow taxi data
+2026-02-07 14:18:09,601 - INFO - ==================================================
+2026-02-07 14:18:09,601 - INFO - Scraping available months for yellow 2024
+2026-02-07 14:18:10,837 - INFO - Found data for 2024-04
+2026-02-07 14:18:10,837 - INFO - Found data for 2024-05
+2026-02-07 14:18:10,837 - INFO - Found data for 2024-06
+2026-02-07 14:18:10,838 - INFO - Found data for 2024-07
+2026-02-07 14:18:10,838 - INFO - Found data for 2024-08
+2026-02-07 14:18:10,838 - INFO - Found data for 2024-09
+2026-02-07 14:18:10,838 - INFO - Found data for 2024-10
+2026-02-07 14:18:10,839 - INFO - Found data for 2024-11
+2026-02-07 14:18:10,839 - INFO - Found data for 2024-12
+2026-02-07 14:18:10,841 - INFO - Found 9 available months for 2024
+2026-02-07 14:19:04,236 - INFO - Starting TLC data scraping...
+2026-02-07 14:19:04,237 - INFO - 
+==================================================
+2026-02-07 14:19:04,237 - INFO - Scraping yellow taxi data
+2026-02-07 14:19:04,237 - INFO - ==================================================
+2026-02-07 14:19:04,237 - INFO - Scraping available months for yellow 2024
+2026-02-07 14:19:05,113 - INFO - Found data for 2024-04
+2026-02-07 14:19:05,113 - INFO - Found data for 2024-05
+2026-02-07 14:19:05,113 - INFO - Found data for 2024-06
+2026-02-07 14:19:05,114 - INFO - Found data for 2024-07
+2026-02-07 14:19:05,114 - INFO - Found data for 2024-08
+2026-02-07 14:19:05,114 - INFO - Found data for 2024-09
+2026-02-07 14:19:05,115 - INFO - Found data for 2024-10
+2026-02-07 14:19:05,115 - INFO - Found data for 2024-11
+2026-02-07 14:19:05,115 - INFO - Found data for 2024-12
+2026-02-07 14:19:05,116 - INFO - Found 9 available months for 2024
+2026-02-07 14:19:05,117 - INFO - Skipping yellow_tripdata_2024-04.parquet - already exists
+2026-02-07 14:19:05,118 - INFO - Skipping yellow_tripdata_2024-05.parquet - already exists
+2026-02-07 14:19:05,118 - INFO - Skipping yellow_tripdata_2024-06.parquet - already exists
+2026-02-07 14:21:29,170 - INFO - Starting TLC data scraping...
+2026-02-07 14:21:29,171 - INFO - 
+==================================================
+2026-02-07 14:21:29,171 - INFO - Scraping yellow taxi data
+2026-02-07 14:21:29,171 - INFO - ==================================================
+2026-02-07 14:21:29,171 - INFO - Scraping available months for yellow 2024
+2026-02-07 14:21:30,465 - INFO - Found data for 2024-04
+2026-02-07 14:21:30,465 - INFO - Found data for 2024-05
+2026-02-07 14:21:30,465 - INFO - Found data for 2024-06
+2026-02-07 14:21:30,465 - INFO - Found data for 2024-07
+2026-02-07 14:21:30,466 - INFO - Found data for 2024-08
+2026-02-07 14:21:30,466 - INFO - Found data for 2024-09
+2026-02-07 14:21:30,466 - INFO - Found data for 2024-10
+2026-02-07 14:21:30,466 - INFO - Found data for 2024-11
+2026-02-07 14:21:30,467 - INFO - Found data for 2024-12
+2026-02-07 14:21:30,468 - INFO - Found 9 available months for 2024
+2026-02-07 14:21:30,469 - INFO - Skipping yellow_tripdata_2024-04.parquet - already exists
+2026-02-07 14:21:30,470 - INFO - Skipping yellow_tripdata_2024-05.parquet - already exists
+2026-02-07 14:21:30,470 - INFO - Skipping yellow_tripdata_2024-06.parquet - already exists
+2026-02-07 14:21:30,471 - INFO - Skipping yellow_tripdata_2024-07.parquet - already exists
+2026-02-07 14:21:30,471 - INFO - Skipping yellow_tripdata_2024-09.parquet - already exists
+2026-02-07 14:21:30,472 - INFO - Skipping yellow_tripdata_2024-08.parquet - already exists
+2026-02-07 14:21:59,044 - INFO - Starting TLC data scraping...
+2026-02-07 14:21:59,045 - INFO - 
+==================================================
+2026-02-07 14:21:59,045 - INFO - Scraping yellow taxi data
+2026-02-07 14:21:59,045 - INFO - ==================================================
+2026-02-07 14:21:59,046 - INFO - Scraping available months for yellow 2024
+2026-02-07 14:22:00,028 - INFO - Found data for 2024-04
+2026-02-07 14:22:00,028 - INFO - Found data for 2024-05
+2026-02-07 14:22:00,028 - INFO - Found data for 2024-06
+2026-02-07 14:22:00,029 - INFO - Found data for 2024-07
+2026-02-07 14:22:00,029 - INFO - Found data for 2024-08
+2026-02-07 14:22:00,029 - INFO - Found data for 2024-09
+2026-02-07 14:22:00,029 - INFO - Found data for 2024-10
+2026-02-07 14:22:00,030 - INFO - Found data for 2024-11
+2026-02-07 14:22:00,030 - INFO - Found data for 2024-12
+2026-02-07 14:22:00,031 - INFO - Found 9 available months for 2024
+2026-02-07 14:22:00,032 - INFO - Skipping yellow_tripdata_2024-04.parquet - already exists
+2026-02-07 14:22:00,033 - INFO - Skipping yellow_tripdata_2024-05.parquet - already exists
+2026-02-07 14:22:00,034 - INFO - Skipping yellow_tripdata_2024-06.parquet - already exists
+2026-02-07 14:22:00,034 - INFO - Skipping yellow_tripdata_2024-07.parquet - already exists
+2026-02-07 14:22:00,034 - INFO - Skipping yellow_tripdata_2024-08.parquet - already exists
+2026-02-07 14:22:00,035 - INFO - Skipping yellow_tripdata_2024-09.parquet - already exists
+2026-02-07 14:22:00,035 - INFO - Skipping yellow_tripdata_2024-10.parquet - already exists
+2026-02-07 14:22:00,035 - INFO - Skipping yellow_tripdata_2024-11.parquet - already exists
+2026-02-07 14:22:00,036 - INFO - Skipping yellow_tripdata_2024-12.parquet - already exists
+2026-02-07 14:22:00,038 - INFO - Download complete: 100.0% success rate
+2026-02-07 14:22:00,038 - INFO - Scraping available months for yellow 2025
+2026-02-07 14:22:00,807 - INFO - Found data for 2025-01
+2026-02-07 14:22:00,807 - INFO - Found data for 2025-02
+2026-02-07 14:22:00,807 - INFO - Found data for 2025-03
+2026-02-07 14:22:00,808 - INFO - Found data for 2025-04
+2026-02-07 14:22:00,808 - INFO - Found data for 2025-05
+2026-02-07 14:22:00,808 - INFO - Found data for 2025-06
+2026-02-07 14:22:00,808 - INFO - Found data for 2025-07
+2026-02-07 14:22:00,809 - INFO - Found data for 2025-08
+2026-02-07 14:22:00,809 - INFO - Found data for 2025-09
+2026-02-07 14:22:00,809 - INFO - Found data for 2025-10
+2026-02-07 14:22:00,809 - INFO - Found data for 2025-11
+2026-02-07 14:22:00,811 - INFO - Found 11 available months for 2025
+2026-02-07 14:22:01,955 - ERROR - Failed to download yellow_tripdata_2025-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-02.parquet
+2026-02-07 14:22:01,956 - ERROR - Failed to download yellow_tripdata_2025-01.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-01.parquet
+2026-02-07 14:22:01,978 - ERROR - Failed to download yellow_tripdata_2025-03.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-03.parquet
+2026-02-07 14:22:03,129 - ERROR - Failed to download yellow_tripdata_2025-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-05.parquet
+2026-02-07 14:22:03,129 - ERROR - Failed to download yellow_tripdata_2025-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-06.parquet
+2026-02-07 14:22:03,130 - ERROR - Failed to download yellow_tripdata_2025-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-04.parquet
+2026-02-07 14:22:04,283 - ERROR - Failed to download yellow_tripdata_2025-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-07.parquet
+2026-02-07 14:22:04,284 - ERROR - Failed to download yellow_tripdata_2025-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-08.parquet
+2026-02-07 14:22:04,284 - ERROR - Failed to download yellow_tripdata_2025-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-09.parquet
+2026-02-07 14:22:05,366 - ERROR - Failed to download yellow_tripdata_2025-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-11.parquet
+2026-02-07 14:22:05,408 - ERROR - Failed to download yellow_tripdata_2025-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-10.parquet
+2026-02-07 14:22:05,412 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:22:05,413 - INFO - December 2025 missing for yellow - downloading December 2023
+2026-02-07 14:22:05,413 - INFO - Skipping yellow_tripdata_2023-12.parquet - already exists
+2026-02-07 14:22:05,819 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2023-01.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:05,834 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2023-02.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:05,852 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2023-03.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:05,868 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2023-04.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:05,880 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2023-06.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:05,893 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2023-12.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:05,906 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2024-04.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:05,919 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2024-05.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:05,932 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2024-06.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:05,947 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2024-07.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:05,961 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2024-08.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:05,979 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2024-09.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:05,992 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2024-10.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:06,004 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2024-11.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:06,013 - ERROR - Error validating C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2024-12.parquet: Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+2026-02-07 14:22:06,013 - INFO - Valid files: 23, Invalid: 15
+2026-02-07 14:22:06,014 - INFO - 
+==================================================
+2026-02-07 14:22:06,014 - INFO - Scraping green taxi data
+2026-02-07 14:22:06,014 - INFO - ==================================================
+2026-02-07 14:22:06,015 - INFO - Scraping available months for green 2024
+2026-02-07 14:22:06,749 - INFO - Found data for 2024-02
+2026-02-07 14:22:06,749 - INFO - Found data for 2024-04
+2026-02-07 14:22:06,749 - INFO - Found data for 2024-05
+2026-02-07 14:22:06,749 - INFO - Found data for 2024-06
+2026-02-07 14:22:06,750 - INFO - Found data for 2024-07
+2026-02-07 14:22:06,750 - INFO - Found data for 2024-08
+2026-02-07 14:22:06,750 - INFO - Found data for 2024-09
+2026-02-07 14:22:06,750 - INFO - Found data for 2024-10
+2026-02-07 14:22:06,750 - INFO - Found data for 2024-11
+2026-02-07 14:22:06,750 - INFO - Found data for 2024-12
+2026-02-07 14:22:06,752 - INFO - Found 10 available months for 2024
+2026-02-07 14:22:07,903 - ERROR - Failed to download green_tripdata_2024-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-02.parquet
+2026-02-07 14:22:07,904 - ERROR - Failed to download green_tripdata_2024-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-05.parquet
+2026-02-07 14:22:07,947 - ERROR - Failed to download green_tripdata_2024-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-04.parquet
+2026-02-07 14:22:09,043 - ERROR - Failed to download green_tripdata_2024-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-07.parquet
+2026-02-07 14:22:09,051 - ERROR - Failed to download green_tripdata_2024-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-06.parquet
+2026-02-07 14:22:09,071 - ERROR - Failed to download green_tripdata_2024-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-08.parquet
+2026-02-07 14:22:10,210 - ERROR - Failed to download green_tripdata_2024-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-10.parquet
+2026-02-07 14:22:10,234 - ERROR - Failed to download green_tripdata_2024-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-09.parquet
+2026-02-07 14:22:10,320 - ERROR - Failed to download green_tripdata_2024-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-11.parquet
+2026-02-07 14:22:11,193 - ERROR - Failed to download green_tripdata_2024-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-12.parquet
+2026-02-07 14:22:11,200 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:22:11,200 - INFO - Scraping available months for green 2025
+2026-02-07 14:22:11,987 - INFO - Found data for 2025-01
+2026-02-07 14:22:11,988 - INFO - Found data for 2025-02
+2026-02-07 14:22:11,988 - INFO - Found data for 2025-03
+2026-02-07 14:22:11,988 - INFO - Found data for 2025-04
+2026-02-07 14:22:11,989 - INFO - Found data for 2025-05
+2026-02-07 14:22:11,989 - INFO - Found data for 2025-06
+2026-02-07 14:22:11,989 - INFO - Found data for 2025-07
+2026-02-07 14:22:11,989 - INFO - Found data for 2025-08
+2026-02-07 14:22:11,990 - INFO - Found data for 2025-09
+2026-02-07 14:22:11,990 - INFO - Found data for 2025-10
+2026-02-07 14:22:11,990 - INFO - Found data for 2025-11
+2026-02-07 14:22:11,991 - INFO - Found 11 available months for 2025
+2026-02-07 14:22:13,175 - ERROR - Failed to download green_tripdata_2025-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-02.parquet
+2026-02-07 14:22:13,185 - ERROR - Failed to download green_tripdata_2025-03.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-03.parquet
+2026-02-07 14:22:13,204 - ERROR - Failed to download green_tripdata_2025-01.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-01.parquet
+2026-02-07 14:22:14,323 - ERROR - Failed to download green_tripdata_2025-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-06.parquet
+2026-02-07 14:22:14,325 - ERROR - Failed to download green_tripdata_2025-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-04.parquet
+2026-02-07 14:22:14,394 - ERROR - Failed to download green_tripdata_2025-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-05.parquet
+2026-02-07 14:22:15,486 - ERROR - Failed to download green_tripdata_2025-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-07.parquet
+2026-02-07 14:22:15,510 - ERROR - Failed to download green_tripdata_2025-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-08.parquet
+2026-02-07 14:22:15,520 - ERROR - Failed to download green_tripdata_2025-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-09.parquet
+2026-02-07 14:22:16,578 - ERROR - Failed to download green_tripdata_2025-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-10.parquet
+2026-02-07 14:22:16,601 - ERROR - Failed to download green_tripdata_2025-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-11.parquet
+2026-02-07 14:22:16,611 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:22:16,612 - INFO - December 2025 missing for green - downloading December 2023
+2026-02-07 14:22:17,649 - ERROR - Failed to download green_tripdata_2023-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2023-12.parquet
+2026-02-07 14:22:17,870 - INFO - Valid files: 23, Invalid: 0
+2026-02-07 14:22:17,870 - INFO - 
+==================================================
+2026-02-07 14:22:17,870 - INFO - SCRAPING SUMMARY
+2026-02-07 14:22:17,870 - INFO - ==================================================
+2026-02-07 14:22:17,870 - INFO - 
+Yellow Taxis:
+2026-02-07 14:22:17,907 - INFO -   Dec 2025 missing: Yes
+2026-02-07 14:22:17,907 - INFO -   Valid files: 23
+2026-02-07 14:22:17,907 - INFO -   Invalid files: 15
+2026-02-07 14:22:17,907 - INFO - 
+Green Taxis:
+2026-02-07 14:22:17,910 - INFO -   Dec 2025 missing: Yes
+2026-02-07 14:22:17,910 - INFO -   Valid files: 23
+2026-02-07 14:22:17,910 - INFO -   Invalid files: 0
+2026-02-07 14:22:17,911 - INFO - Skipping yellow 2024-01 - already exists
+2026-02-07 14:22:17,911 - INFO - Skipping yellow 2024-02 - already exists
+2026-02-07 14:22:17,911 - INFO - Skipping yellow 2024-03 - already exists
+2026-02-07 14:22:17,912 - INFO - Skipping yellow 2024-04 - already exists
+2026-02-07 14:22:17,912 - INFO - Skipping yellow 2024-05 - already exists
+2026-02-07 14:22:17,912 - INFO - Skipping yellow 2024-06 - already exists
+2026-02-07 14:22:17,912 - INFO - Skipping yellow 2024-07 - already exists
+2026-02-07 14:22:17,912 - INFO - Skipping yellow 2024-08 - already exists
+2026-02-07 14:22:17,912 - INFO - Skipping yellow 2024-09 - already exists
+2026-02-07 14:22:17,913 - INFO - Skipping yellow 2024-10 - already exists
+2026-02-07 14:22:17,913 - INFO - Skipping yellow 2024-11 - already exists
+2026-02-07 14:22:17,913 - INFO - Skipping yellow 2024-12 - already exists
+2026-02-07 14:22:17,913 - INFO - Skipping yellow 2025-01 - already exists
+2026-02-07 14:22:17,914 - INFO - Skipping yellow 2025-02 - already exists
+2026-02-07 14:22:17,914 - INFO - Skipping yellow 2025-03 - already exists
+2026-02-07 14:22:17,914 - INFO - Skipping yellow 2025-04 - already exists
+2026-02-07 14:22:17,914 - INFO - Skipping yellow 2025-05 - already exists
+2026-02-07 14:22:17,915 - INFO - Skipping yellow 2025-06 - already exists
+2026-02-07 14:22:17,915 - INFO - Skipping yellow 2025-07 - already exists
+2026-02-07 14:22:17,915 - INFO - Skipping yellow 2025-08 - already exists
+2026-02-07 14:22:17,915 - INFO - Skipping yellow 2025-09 - already exists
+2026-02-07 14:22:17,916 - INFO - Skipping yellow 2025-10 - already exists
+2026-02-07 14:22:17,916 - INFO - Skipping yellow 2025-11 - already exists
+2026-02-07 14:22:17,916 - INFO - Imputing December 2025 for yellow
+2026-02-07 14:22:17,916 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2023-12.parquet
+2026-02-07 14:22:17,917 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024-12.parquet
+2026-02-07 14:22:17,917 - ERROR - Missing imputation data
+2026-02-07 14:22:17,917 - INFO - Skipping green 2024-01 - already exists
+2026-02-07 14:22:17,917 - INFO - Skipping green 2024-02 - already exists
+2026-02-07 14:22:17,917 - INFO - Skipping green 2024-03 - already exists
+2026-02-07 14:22:17,918 - INFO - Skipping green 2024-04 - already exists
+2026-02-07 14:22:17,918 - INFO - Skipping green 2024-05 - already exists
+2026-02-07 14:22:17,918 - INFO - Skipping green 2024-06 - already exists
+2026-02-07 14:22:17,918 - INFO - Skipping green 2024-07 - already exists
+2026-02-07 14:22:17,919 - INFO - Skipping green 2024-08 - already exists
+2026-02-07 14:22:17,919 - INFO - Skipping green 2024-09 - already exists
+2026-02-07 14:22:17,919 - INFO - Skipping green 2024-10 - already exists
+2026-02-07 14:22:17,919 - INFO - Skipping green 2024-11 - already exists
+2026-02-07 14:22:17,920 - INFO - Skipping green 2024-12 - already exists
+2026-02-07 14:22:17,920 - INFO - Skipping green 2025-01 - already exists
+2026-02-07 14:22:17,920 - INFO - Skipping green 2025-02 - already exists
+2026-02-07 14:22:17,920 - INFO - Skipping green 2025-03 - already exists
+2026-02-07 14:22:17,921 - INFO - Skipping green 2025-04 - already exists
+2026-02-07 14:22:17,921 - INFO - Skipping green 2025-05 - already exists
+2026-02-07 14:22:17,921 - INFO - Skipping green 2025-06 - already exists
+2026-02-07 14:22:17,921 - INFO - Skipping green 2025-07 - already exists
+2026-02-07 14:22:17,921 - INFO - Skipping green 2025-08 - already exists
+2026-02-07 14:22:17,922 - INFO - Skipping green 2025-09 - already exists
+2026-02-07 14:22:17,922 - INFO - Skipping green 2025-10 - already exists
+2026-02-07 14:22:17,923 - INFO - Skipping green 2025-11 - already exists
+2026-02-07 14:22:17,923 - INFO - Imputing December 2025 for green
+2026-02-07 14:22:17,923 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2023-12.parquet
+2026-02-07 14:22:17,924 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024-12.parquet
+2026-02-07 14:22:17,924 - ERROR - Missing imputation data
+2026-02-07 14:22:17,925 - INFO - Analyzing traffic flow for 2025
+2026-02-07 14:22:18,281 - INFO - Analyzing traffic flow for 2024
+2026-02-07 14:24:07,478 - INFO - Starting TLC data scraping...
+2026-02-07 14:24:07,478 - INFO - 
+==================================================
+2026-02-07 14:24:07,479 - INFO - Scraping yellow taxi data
+2026-02-07 14:24:07,479 - INFO - ==================================================
+2026-02-07 14:24:07,479 - INFO - Scraping available months for yellow 2024
+2026-02-07 14:24:10,416 - INFO - Found data for 2024-04
+2026-02-07 14:24:10,417 - INFO - Found data for 2024-05
+2026-02-07 14:24:10,417 - INFO - Found data for 2024-06
+2026-02-07 14:24:10,417 - INFO - Found data for 2024-07
+2026-02-07 14:24:10,417 - INFO - Found data for 2024-08
+2026-02-07 14:24:10,418 - INFO - Found data for 2024-09
+2026-02-07 14:24:10,418 - INFO - Found data for 2024-10
+2026-02-07 14:24:10,418 - INFO - Found data for 2024-11
+2026-02-07 14:24:10,418 - INFO - Found data for 2024-12
+2026-02-07 14:24:10,420 - INFO - Found 9 available months for 2024
+2026-02-07 14:24:11,639 - ERROR - Failed to download yellow_tripdata_2024-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-06.parquet
+2026-02-07 14:24:11,647 - ERROR - Failed to download yellow_tripdata_2024-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-04.parquet
+2026-02-07 14:24:11,652 - ERROR - Failed to download yellow_tripdata_2024-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-05.parquet
+2026-02-07 14:24:12,842 - ERROR - Failed to download yellow_tripdata_2024-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-09.parquet
+2026-02-07 14:24:12,850 - ERROR - Failed to download yellow_tripdata_2024-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-07.parquet
+2026-02-07 14:24:12,851 - ERROR - Failed to download yellow_tripdata_2024-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-08.parquet
+2026-02-07 14:24:14,085 - ERROR - Failed to download yellow_tripdata_2024-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-11.parquet
+2026-02-07 14:24:14,096 - ERROR - Failed to download yellow_tripdata_2024-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-12.parquet
+2026-02-07 14:24:14,105 - ERROR - Failed to download yellow_tripdata_2024-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-10.parquet
+2026-02-07 14:24:14,117 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:24:14,118 - INFO - Scraping available months for yellow 2025
+2026-02-07 14:24:15,169 - INFO - Found data for 2025-01
+2026-02-07 14:24:15,170 - INFO - Found data for 2025-02
+2026-02-07 14:24:15,170 - INFO - Found data for 2025-03
+2026-02-07 14:24:15,170 - INFO - Found data for 2025-04
+2026-02-07 14:24:15,171 - INFO - Found data for 2025-05
+2026-02-07 14:24:15,171 - INFO - Found data for 2025-06
+2026-02-07 14:24:15,171 - INFO - Found data for 2025-07
+2026-02-07 14:24:15,171 - INFO - Found data for 2025-08
+2026-02-07 14:24:15,171 - INFO - Found data for 2025-09
+2026-02-07 14:24:15,172 - INFO - Found data for 2025-10
+2026-02-07 14:24:15,172 - INFO - Found data for 2025-11
+2026-02-07 14:24:15,174 - INFO - Found 11 available months for 2025
+2026-02-07 14:24:16,284 - ERROR - Failed to download yellow_tripdata_2025-03.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-03.parquet
+2026-02-07 14:24:16,285 - ERROR - Failed to download yellow_tripdata_2025-01.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-01.parquet
+2026-02-07 14:24:16,300 - ERROR - Failed to download yellow_tripdata_2025-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-02.parquet
+2026-02-07 14:24:17,479 - ERROR - Failed to download yellow_tripdata_2025-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-05.parquet
+2026-02-07 14:24:17,491 - ERROR - Failed to download yellow_tripdata_2025-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-06.parquet
+2026-02-07 14:24:17,499 - ERROR - Failed to download yellow_tripdata_2025-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-04.parquet
+2026-02-07 14:24:18,707 - ERROR - Failed to download yellow_tripdata_2025-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-07.parquet
+2026-02-07 14:24:18,709 - ERROR - Failed to download yellow_tripdata_2025-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-09.parquet
+2026-02-07 14:24:18,710 - ERROR - Failed to download yellow_tripdata_2025-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-08.parquet
+2026-02-07 14:24:19,915 - ERROR - Failed to download yellow_tripdata_2025-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-11.parquet
+2026-02-07 14:24:19,916 - ERROR - Failed to download yellow_tripdata_2025-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-10.parquet
+2026-02-07 14:24:19,930 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:24:19,931 - INFO - December 2025 missing for yellow - downloading December 2023
+2026-02-07 14:24:23,633 - ERROR - Failed to download yellow_tripdata_2023-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2023-12.parquet
+2026-02-07 14:24:23,639 - INFO - Valid files: 0, Invalid: 0
+2026-02-07 14:24:23,640 - INFO - 
+==================================================
+2026-02-07 14:24:23,641 - INFO - Scraping green taxi data
+2026-02-07 14:24:23,641 - INFO - ==================================================
+2026-02-07 14:24:23,643 - INFO - Scraping available months for green 2024
+2026-02-07 14:24:24,455 - INFO - Found data for 2024-02
+2026-02-07 14:24:24,455 - INFO - Found data for 2024-04
+2026-02-07 14:24:24,455 - INFO - Found data for 2024-05
+2026-02-07 14:24:24,456 - INFO - Found data for 2024-06
+2026-02-07 14:24:24,456 - INFO - Found data for 2024-07
+2026-02-07 14:24:24,456 - INFO - Found data for 2024-08
+2026-02-07 14:24:24,456 - INFO - Found data for 2024-09
+2026-02-07 14:24:24,456 - INFO - Found data for 2024-10
+2026-02-07 14:24:24,456 - INFO - Found data for 2024-11
+2026-02-07 14:24:24,457 - INFO - Found data for 2024-12
+2026-02-07 14:24:24,458 - INFO - Found 10 available months for 2024
+2026-02-07 14:24:25,700 - ERROR - Failed to download green_tripdata_2024-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-04.parquet
+2026-02-07 14:24:25,701 - ERROR - Failed to download green_tripdata_2024-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-05.parquet
+2026-02-07 14:24:25,838 - ERROR - Failed to download green_tripdata_2024-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-02.parquet
+2026-02-07 14:24:27,413 - ERROR - Failed to download green_tripdata_2024-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-06.parquet
+2026-02-07 14:24:27,627 - ERROR - Failed to download green_tripdata_2024-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-08.parquet
+2026-02-07 14:24:27,637 - ERROR - Failed to download green_tripdata_2024-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-07.parquet
+2026-02-07 14:24:28,521 - ERROR - Failed to download green_tripdata_2024-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-09.parquet
+2026-02-07 14:24:28,545 - ERROR - Failed to download green_tripdata_2024-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-10.parquet
+2026-02-07 14:24:28,768 - ERROR - Failed to download green_tripdata_2024-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-11.parquet
+2026-02-07 14:24:29,597 - ERROR - Failed to download green_tripdata_2024-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-12.parquet
+2026-02-07 14:24:29,602 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:24:29,602 - INFO - Scraping available months for green 2025
+2026-02-07 14:24:30,511 - INFO - Found data for 2025-01
+2026-02-07 14:24:30,512 - INFO - Found data for 2025-02
+2026-02-07 14:24:30,512 - INFO - Found data for 2025-03
+2026-02-07 14:24:30,512 - INFO - Found data for 2025-04
+2026-02-07 14:24:30,512 - INFO - Found data for 2025-05
+2026-02-07 14:24:30,513 - INFO - Found data for 2025-06
+2026-02-07 14:24:30,513 - INFO - Found data for 2025-07
+2026-02-07 14:24:30,513 - INFO - Found data for 2025-08
+2026-02-07 14:24:30,513 - INFO - Found data for 2025-09
+2026-02-07 14:24:30,514 - INFO - Found data for 2025-10
+2026-02-07 14:24:30,514 - INFO - Found data for 2025-11
+2026-02-07 14:24:30,515 - INFO - Found 11 available months for 2025
+2026-02-07 14:24:31,616 - ERROR - Failed to download green_tripdata_2025-01.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-01.parquet
+2026-02-07 14:24:31,624 - ERROR - Failed to download green_tripdata_2025-03.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-03.parquet
+2026-02-07 14:24:31,642 - ERROR - Failed to download green_tripdata_2025-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-02.parquet
+2026-02-07 14:24:32,763 - ERROR - Failed to download green_tripdata_2025-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-05.parquet
+2026-02-07 14:24:32,765 - ERROR - Failed to download green_tripdata_2025-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-06.parquet
+2026-02-07 14:24:32,766 - ERROR - Failed to download green_tripdata_2025-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-04.parquet
+2026-02-07 14:24:33,703 - ERROR - Failed to download green_tripdata_2025-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-09.parquet
+2026-02-07 14:24:33,892 - ERROR - Failed to download green_tripdata_2025-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-07.parquet
+2026-02-07 14:24:33,924 - ERROR - Failed to download green_tripdata_2025-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-08.parquet
+2026-02-07 14:24:34,791 - ERROR - Failed to download green_tripdata_2025-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-10.parquet
+2026-02-07 14:24:34,896 - ERROR - Failed to download green_tripdata_2025-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-11.parquet
+2026-02-07 14:24:34,904 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:24:34,905 - INFO - December 2025 missing for green - downloading December 2023
+2026-02-07 14:24:35,577 - ERROR - Failed to download green_tripdata_2023-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2023-12.parquet
+2026-02-07 14:24:35,583 - INFO - Valid files: 0, Invalid: 0
+2026-02-07 14:24:35,584 - INFO - 
+==================================================
+2026-02-07 14:24:35,584 - INFO - SCRAPING SUMMARY
+2026-02-07 14:24:35,584 - INFO - ==================================================
+2026-02-07 14:24:35,585 - INFO - 
+Yellow Taxis:
+2026-02-07 14:24:35,592 - INFO -   Dec 2025 missing: Yes
+2026-02-07 14:24:35,592 - INFO -   Valid files: 0
+2026-02-07 14:24:35,592 - INFO -   Invalid files: 0
+2026-02-07 14:24:35,592 - INFO - 
+Green Taxis:
+2026-02-07 14:24:35,596 - INFO -   Dec 2025 missing: Yes
+2026-02-07 14:24:35,596 - INFO -   Valid files: 0
+2026-02-07 14:24:35,596 - INFO -   Invalid files: 0
+2026-02-07 14:24:35,597 - INFO - Skipping yellow 2024-01 - already exists
+2026-02-07 14:24:35,597 - INFO - Skipping yellow 2024-02 - already exists
+2026-02-07 14:24:35,597 - INFO - Skipping yellow 2024-03 - already exists
+2026-02-07 14:24:35,597 - INFO - Skipping yellow 2024-04 - already exists
+2026-02-07 14:24:35,597 - INFO - Skipping yellow 2024-05 - already exists
+2026-02-07 14:24:35,598 - INFO - Skipping yellow 2024-06 - already exists
+2026-02-07 14:24:35,598 - INFO - Skipping yellow 2024-07 - already exists
+2026-02-07 14:24:35,598 - INFO - Skipping yellow 2024-08 - already exists
+2026-02-07 14:24:35,598 - INFO - Skipping yellow 2024-09 - already exists
+2026-02-07 14:24:35,599 - INFO - Skipping yellow 2024-10 - already exists
+2026-02-07 14:24:35,599 - INFO - Skipping yellow 2024-11 - already exists
+2026-02-07 14:24:35,599 - INFO - Skipping yellow 2024-12 - already exists
+2026-02-07 14:24:35,599 - INFO - Skipping yellow 2025-01 - already exists
+2026-02-07 14:24:35,600 - INFO - Skipping yellow 2025-02 - already exists
+2026-02-07 14:24:35,600 - INFO - Skipping yellow 2025-03 - already exists
+2026-02-07 14:24:35,600 - INFO - Skipping yellow 2025-04 - already exists
+2026-02-07 14:24:35,600 - INFO - Skipping yellow 2025-05 - already exists
+2026-02-07 14:24:35,600 - INFO - Skipping yellow 2025-06 - already exists
+2026-02-07 14:24:35,601 - INFO - Skipping yellow 2025-07 - already exists
+2026-02-07 14:24:35,601 - INFO - Skipping yellow 2025-08 - already exists
+2026-02-07 14:24:35,601 - INFO - Skipping yellow 2025-09 - already exists
+2026-02-07 14:24:35,601 - INFO - Skipping yellow 2025-10 - already exists
+2026-02-07 14:24:35,602 - INFO - Skipping yellow 2025-11 - already exists
+2026-02-07 14:24:35,602 - INFO - Imputing December 2025 for yellow
+2026-02-07 14:24:35,602 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2023-12.parquet
+2026-02-07 14:24:35,602 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_2024-12.parquet
+2026-02-07 14:24:35,603 - ERROR - Missing imputation data
+2026-02-07 14:24:35,603 - INFO - Skipping green 2024-01 - already exists
+2026-02-07 14:24:35,603 - INFO - Skipping green 2024-02 - already exists
+2026-02-07 14:24:35,603 - INFO - Skipping green 2024-03 - already exists
+2026-02-07 14:24:35,604 - INFO - Skipping green 2024-04 - already exists
+2026-02-07 14:24:35,604 - INFO - Skipping green 2024-05 - already exists
+2026-02-07 14:24:35,604 - INFO - Skipping green 2024-06 - already exists
+2026-02-07 14:24:35,604 - INFO - Skipping green 2024-07 - already exists
+2026-02-07 14:24:35,605 - INFO - Skipping green 2024-08 - already exists
+2026-02-07 14:24:35,605 - INFO - Skipping green 2024-09 - already exists
+2026-02-07 14:24:35,605 - INFO - Skipping green 2024-10 - already exists
+2026-02-07 14:24:35,606 - INFO - Skipping green 2024-11 - already exists
+2026-02-07 14:24:35,606 - INFO - Skipping green 2024-12 - already exists
+2026-02-07 14:24:35,606 - INFO - Skipping green 2025-01 - already exists
+2026-02-07 14:24:35,606 - INFO - Skipping green 2025-02 - already exists
+2026-02-07 14:24:35,606 - INFO - Skipping green 2025-03 - already exists
+2026-02-07 14:24:35,607 - INFO - Skipping green 2025-04 - already exists
+2026-02-07 14:24:35,607 - INFO - Skipping green 2025-05 - already exists
+2026-02-07 14:24:35,607 - INFO - Skipping green 2025-06 - already exists
+2026-02-07 14:24:35,607 - INFO - Skipping green 2025-07 - already exists
+2026-02-07 14:24:35,607 - INFO - Skipping green 2025-08 - already exists
+2026-02-07 14:24:35,608 - INFO - Skipping green 2025-09 - already exists
+2026-02-07 14:24:35,608 - INFO - Skipping green 2025-10 - already exists
+2026-02-07 14:24:35,608 - INFO - Skipping green 2025-11 - already exists
+2026-02-07 14:24:35,608 - INFO - Imputing December 2025 for green
+2026-02-07 14:24:35,608 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2023-12.parquet
+2026-02-07 14:24:35,608 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_2024-12.parquet
+2026-02-07 14:24:35,609 - ERROR - Missing imputation data
+2026-02-07 14:24:35,610 - INFO - Analyzing traffic flow for 2025
+2026-02-07 14:24:35,854 - INFO - Analyzing traffic flow for 2024
+2026-02-07 14:26:52,440 - INFO - Starting TLC data scraping...
+2026-02-07 14:26:52,441 - INFO - 
+==================================================
+2026-02-07 14:26:52,441 - INFO - Scraping yellow taxi data
+2026-02-07 14:26:52,441 - INFO - ==================================================
+2026-02-07 14:26:52,442 - INFO - Scraping available months for yellow 2024
+2026-02-07 14:26:53,859 - INFO - Found data for 2024-04
+2026-02-07 14:26:53,859 - INFO - Found data for 2024-05
+2026-02-07 14:26:53,859 - INFO - Found data for 2024-06
+2026-02-07 14:26:53,859 - INFO - Found data for 2024-07
+2026-02-07 14:26:53,860 - INFO - Found data for 2024-08
+2026-02-07 14:26:53,860 - INFO - Found data for 2024-09
+2026-02-07 14:26:53,860 - INFO - Found data for 2024-10
+2026-02-07 14:26:53,861 - INFO - Found data for 2024-11
+2026-02-07 14:26:53,861 - INFO - Found data for 2024-12
+2026-02-07 14:26:53,862 - INFO - Found 9 available months for 2024
+2026-02-07 14:26:55,801 - ERROR - Failed to download yellow_tripdata_2024-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-04.parquet
+2026-02-07 14:26:55,816 - ERROR - Failed to download yellow_tripdata_2024-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-05.parquet
+2026-02-07 14:26:56,473 - ERROR - Failed to download yellow_tripdata_2024-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-06.parquet
+2026-02-07 14:26:57,871 - ERROR - Failed to download yellow_tripdata_2024-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-07.parquet
+2026-02-07 14:26:57,881 - ERROR - Failed to download yellow_tripdata_2024-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-08.parquet
+2026-02-07 14:26:58,200 - ERROR - Failed to download yellow_tripdata_2024-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-09.parquet
+2026-02-07 14:26:59,483 - ERROR - Failed to download yellow_tripdata_2024-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-11.parquet
+2026-02-07 14:26:59,484 - ERROR - Failed to download yellow_tripdata_2024-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-10.parquet
+2026-02-07 14:26:59,486 - ERROR - Failed to download yellow_tripdata_2024-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-12.parquet
+2026-02-07 14:26:59,504 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:26:59,505 - INFO - Scraping available months for yellow 2025
+2026-02-07 14:27:12,578 - INFO - Starting TLC data scraping...
+2026-02-07 14:27:12,579 - INFO - 
+==================================================
+2026-02-07 14:27:12,579 - INFO - Scraping yellow taxi data
+2026-02-07 14:27:12,579 - INFO - ==================================================
+2026-02-07 14:27:12,580 - INFO - Scraping available months for yellow 2024
+2026-02-07 14:27:14,147 - INFO - Found data for 2024-04
+2026-02-07 14:27:14,147 - INFO - Found data for 2024-05
+2026-02-07 14:27:14,148 - INFO - Found data for 2024-06
+2026-02-07 14:27:14,148 - INFO - Found data for 2024-07
+2026-02-07 14:27:14,148 - INFO - Found data for 2024-08
+2026-02-07 14:27:14,148 - INFO - Found data for 2024-09
+2026-02-07 14:27:14,149 - INFO - Found data for 2024-10
+2026-02-07 14:27:14,149 - INFO - Found data for 2024-11
+2026-02-07 14:27:14,149 - INFO - Found data for 2024-12
+2026-02-07 14:27:14,151 - INFO - Found 9 available months for 2024
+2026-02-07 14:27:15,088 - ERROR - Failed to download yellow_tripdata_2024-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-04.parquet
+2026-02-07 14:27:15,120 - ERROR - Failed to download yellow_tripdata_2024-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-05.parquet
+2026-02-07 14:27:15,124 - ERROR - Failed to download yellow_tripdata_2024-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-06.parquet
+2026-02-07 14:27:15,962 - ERROR - Failed to download yellow_tripdata_2024-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-07.parquet
+2026-02-07 14:27:16,008 - ERROR - Failed to download yellow_tripdata_2024-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-09.parquet
+2026-02-07 14:27:16,016 - ERROR - Failed to download yellow_tripdata_2024-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-08.parquet
+2026-02-07 14:27:16,804 - ERROR - Failed to download yellow_tripdata_2024-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-10.parquet
+2026-02-07 14:27:16,811 - ERROR - Failed to download yellow_tripdata_2024-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-11.parquet
+2026-02-07 14:27:16,818 - ERROR - Failed to download yellow_tripdata_2024-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-12.parquet
+2026-02-07 14:27:16,830 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:27:16,831 - INFO - Scraping available months for yellow 2025
+2026-02-07 14:28:28,767 - INFO - Starting TLC data scraping...
+2026-02-07 14:28:28,768 - INFO - 
+==================================================
+2026-02-07 14:28:28,769 - INFO - Scraping yellow taxi data
+2026-02-07 14:28:28,769 - INFO - ==================================================
+2026-02-07 14:28:28,769 - INFO - Scraping available months for yellow 2024
+2026-02-07 14:28:29,653 - INFO - Found data for 2024-04
+2026-02-07 14:28:29,653 - INFO - Found data for 2024-05
+2026-02-07 14:28:29,653 - INFO - Found data for 2024-06
+2026-02-07 14:28:29,653 - INFO - Found data for 2024-07
+2026-02-07 14:28:29,654 - INFO - Found data for 2024-08
+2026-02-07 14:28:29,654 - INFO - Found data for 2024-09
+2026-02-07 14:28:29,654 - INFO - Found data for 2024-10
+2026-02-07 14:28:29,654 - INFO - Found data for 2024-11
+2026-02-07 14:28:29,655 - INFO - Found data for 2024-12
+2026-02-07 14:28:29,656 - INFO - Found 9 available months for 2024
+2026-02-07 14:28:30,513 - ERROR - Failed to download yellow_tripdata_2024-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-05.parquet
+2026-02-07 14:28:30,514 - ERROR - Failed to download yellow_tripdata_2024-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-06.parquet
+2026-02-07 14:28:30,515 - ERROR - Failed to download yellow_tripdata_2024-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-04.parquet
+2026-02-07 14:28:31,325 - ERROR - Failed to download yellow_tripdata_2024-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-08.parquet
+2026-02-07 14:28:31,332 - ERROR - Failed to download yellow_tripdata_2024-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-09.parquet
+2026-02-07 14:28:31,333 - ERROR - Failed to download yellow_tripdata_2024-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-07.parquet
+2026-02-07 14:28:32,287 - ERROR - Failed to download yellow_tripdata_2024-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-11.parquet
+2026-02-07 14:28:32,294 - ERROR - Failed to download yellow_tripdata_2024-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-12.parquet
+2026-02-07 14:28:32,301 - ERROR - Failed to download yellow_tripdata_2024-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2024-10.parquet
+2026-02-07 14:28:32,312 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:28:32,312 - INFO - Scraping available months for yellow 2025
+2026-02-07 14:28:33,098 - INFO - Found data for 2025-01
+2026-02-07 14:28:33,099 - INFO - Found data for 2025-02
+2026-02-07 14:28:33,099 - INFO - Found data for 2025-03
+2026-02-07 14:28:33,099 - INFO - Found data for 2025-04
+2026-02-07 14:28:33,099 - INFO - Found data for 2025-05
+2026-02-07 14:28:33,100 - INFO - Found data for 2025-06
+2026-02-07 14:28:33,100 - INFO - Found data for 2025-07
+2026-02-07 14:28:33,100 - INFO - Found data for 2025-08
+2026-02-07 14:28:33,100 - INFO - Found data for 2025-09
+2026-02-07 14:28:33,101 - INFO - Found data for 2025-10
+2026-02-07 14:28:33,101 - INFO - Found data for 2025-11
+2026-02-07 14:28:33,102 - INFO - Found 11 available months for 2025
+2026-02-07 14:28:33,907 - ERROR - Failed to download yellow_tripdata_2025-01.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-01.parquet
+2026-02-07 14:28:33,909 - ERROR - Failed to download yellow_tripdata_2025-03.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-03.parquet
+2026-02-07 14:28:33,929 - ERROR - Failed to download yellow_tripdata_2025-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-02.parquet
+2026-02-07 14:28:34,746 - ERROR - Failed to download yellow_tripdata_2025-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-04.parquet
+2026-02-07 14:28:34,756 - ERROR - Failed to download yellow_tripdata_2025-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-06.parquet
+2026-02-07 14:28:34,757 - ERROR - Failed to download yellow_tripdata_2025-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-05.parquet
+2026-02-07 14:28:35,697 - ERROR - Failed to download yellow_tripdata_2025-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-08.parquet
+2026-02-07 14:28:35,709 - ERROR - Failed to download yellow_tripdata_2025-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-09.parquet
+2026-02-07 14:28:35,710 - ERROR - Failed to download yellow_tripdata_2025-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-07.parquet
+2026-02-07 14:28:36,432 - ERROR - Failed to download yellow_tripdata_2025-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-10.parquet
+2026-02-07 14:28:36,433 - ERROR - Failed to download yellow_tripdata_2025-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2025-11.parquet
+2026-02-07 14:28:36,438 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:28:36,438 - INFO - December 2025 missing for yellow - downloading December 2023
+2026-02-07 14:28:37,108 - ERROR - Failed to download yellow_tripdata_2023-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_2023-12.parquet
+2026-02-07 14:28:37,110 - INFO - Valid files: 0, Invalid: 0
+2026-02-07 14:28:37,110 - INFO - 
+==================================================
+2026-02-07 14:28:37,111 - INFO - Scraping green taxi data
+2026-02-07 14:28:37,111 - INFO - ==================================================
+2026-02-07 14:28:37,111 - INFO - Scraping available months for green 2024
+2026-02-07 14:28:37,878 - INFO - Found data for 2024-02
+2026-02-07 14:28:37,878 - INFO - Found data for 2024-04
+2026-02-07 14:28:37,879 - INFO - Found data for 2024-05
+2026-02-07 14:28:37,879 - INFO - Found data for 2024-06
+2026-02-07 14:28:37,879 - INFO - Found data for 2024-07
+2026-02-07 14:28:37,879 - INFO - Found data for 2024-08
+2026-02-07 14:28:37,879 - INFO - Found data for 2024-09
+2026-02-07 14:28:37,880 - INFO - Found data for 2024-10
+2026-02-07 14:28:37,880 - INFO - Found data for 2024-11
+2026-02-07 14:28:37,880 - INFO - Found data for 2024-12
+2026-02-07 14:28:37,882 - INFO - Found 10 available months for 2024
+2026-02-07 14:28:38,828 - ERROR - Failed to download green_tripdata_2024-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-05.parquet
+2026-02-07 14:28:38,842 - ERROR - Failed to download green_tripdata_2024-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-02.parquet
+2026-02-07 14:28:38,844 - ERROR - Failed to download green_tripdata_2024-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-04.parquet
+2026-02-07 14:28:39,672 - ERROR - Failed to download green_tripdata_2024-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-06.parquet
+2026-02-07 14:28:39,681 - ERROR - Failed to download green_tripdata_2024-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-08.parquet
+2026-02-07 14:28:39,688 - ERROR - Failed to download green_tripdata_2024-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-07.parquet
+2026-02-07 14:28:40,486 - ERROR - Failed to download green_tripdata_2024-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-10.parquet
+2026-02-07 14:28:40,487 - ERROR - Failed to download green_tripdata_2024-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-09.parquet
+2026-02-07 14:28:40,497 - ERROR - Failed to download green_tripdata_2024-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-11.parquet
+2026-02-07 14:28:41,174 - ERROR - Failed to download green_tripdata_2024-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2024-12.parquet
+2026-02-07 14:28:41,184 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:28:41,185 - INFO - Scraping available months for green 2025
+2026-02-07 14:28:41,943 - INFO - Found data for 2025-01
+2026-02-07 14:28:41,943 - INFO - Found data for 2025-02
+2026-02-07 14:28:41,944 - INFO - Found data for 2025-03
+2026-02-07 14:28:41,944 - INFO - Found data for 2025-04
+2026-02-07 14:28:41,944 - INFO - Found data for 2025-05
+2026-02-07 14:28:41,944 - INFO - Found data for 2025-06
+2026-02-07 14:28:41,944 - INFO - Found data for 2025-07
+2026-02-07 14:28:41,944 - INFO - Found data for 2025-08
+2026-02-07 14:28:41,944 - INFO - Found data for 2025-09
+2026-02-07 14:28:41,945 - INFO - Found data for 2025-10
+2026-02-07 14:28:41,945 - INFO - Found data for 2025-11
+2026-02-07 14:28:41,946 - INFO - Found 11 available months for 2025
+2026-02-07 14:28:42,778 - ERROR - Failed to download green_tripdata_2025-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-02.parquet
+2026-02-07 14:28:42,780 - ERROR - Failed to download green_tripdata_2025-01.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-01.parquet
+2026-02-07 14:28:42,795 - ERROR - Failed to download green_tripdata_2025-03.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-03.parquet
+2026-02-07 14:28:43,776 - ERROR - Failed to download green_tripdata_2025-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-04.parquet
+2026-02-07 14:28:43,791 - ERROR - Failed to download green_tripdata_2025-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-06.parquet
+2026-02-07 14:28:43,802 - ERROR - Failed to download green_tripdata_2025-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-05.parquet
+2026-02-07 14:28:44,682 - ERROR - Failed to download green_tripdata_2025-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-08.parquet
+2026-02-07 14:28:44,696 - ERROR - Failed to download green_tripdata_2025-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-07.parquet
+2026-02-07 14:28:44,698 - ERROR - Failed to download green_tripdata_2025-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-09.parquet
+2026-02-07 14:28:45,488 - ERROR - Failed to download green_tripdata_2025-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-11.parquet
+2026-02-07 14:28:45,489 - ERROR - Failed to download green_tripdata_2025-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_2025-10.parquet
+2026-02-07 14:28:45,502 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:28:45,503 - INFO - December 2025 missing for green - downloading December 2023
+2026-02-07 14:29:10,360 - INFO - Starting TLC data scraping...
+2026-02-07 14:29:10,361 - INFO - 
+==================================================
+2026-02-07 14:29:10,361 - INFO - Scraping yellow taxi data
+2026-02-07 14:29:10,361 - INFO - ==================================================
+2026-02-07 14:29:10,362 - INFO - Scraping available months for yellow 2024
+2026-02-07 14:29:11,311 - INFO - Found data for 2024-04
+2026-02-07 14:29:11,311 - INFO - Found data for 2024-05
+2026-02-07 14:29:11,312 - INFO - Found data for 2024-06
+2026-02-07 14:29:11,312 - INFO - Found data for 2024-07
+2026-02-07 14:29:11,312 - INFO - Found data for 2024-08
+2026-02-07 14:29:11,312 - INFO - Found data for 2024-09
+2026-02-07 14:29:11,313 - INFO - Found data for 2024-10
+2026-02-07 14:29:11,313 - INFO - Found data for 2024-11
+2026-02-07 14:29:11,313 - INFO - Found data for 2024-12
+2026-02-07 14:29:11,314 - INFO - Found 9 available months for 2024
+2026-02-07 14:29:13,857 - ERROR - Failed to download yellow_tripdata_2024-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-04.parquet
+2026-02-07 14:29:13,857 - ERROR - Failed to download yellow_tripdata_2024-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-05.parquet
+2026-02-07 14:29:13,858 - ERROR - Failed to download yellow_tripdata_2024-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-06.parquet
+2026-02-07 14:29:14,638 - ERROR - Failed to download yellow_tripdata_2024-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-08.parquet
+2026-02-07 14:29:14,639 - ERROR - Failed to download yellow_tripdata_2024-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-09.parquet
+2026-02-07 14:29:14,651 - ERROR - Failed to download yellow_tripdata_2024-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-07.parquet
+2026-02-07 14:29:15,556 - ERROR - Failed to download yellow_tripdata_2024-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-11.parquet
+2026-02-07 14:29:15,557 - ERROR - Failed to download yellow_tripdata_2024-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-10.parquet
+2026-02-07 14:29:15,583 - ERROR - Failed to download yellow_tripdata_2024-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-12.parquet
+2026-02-07 14:29:15,588 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:29:15,589 - INFO - Scraping available months for yellow 2025
+2026-02-07 14:29:16,413 - INFO - Found data for 2025-01
+2026-02-07 14:29:16,413 - INFO - Found data for 2025-02
+2026-02-07 14:29:16,413 - INFO - Found data for 2025-03
+2026-02-07 14:29:16,413 - INFO - Found data for 2025-04
+2026-02-07 14:29:16,414 - INFO - Found data for 2025-05
+2026-02-07 14:29:16,414 - INFO - Found data for 2025-06
+2026-02-07 14:29:16,414 - INFO - Found data for 2025-07
+2026-02-07 14:29:16,414 - INFO - Found data for 2025-08
+2026-02-07 14:29:16,414 - INFO - Found data for 2025-09
+2026-02-07 14:29:16,414 - INFO - Found data for 2025-10
+2026-02-07 14:29:16,415 - INFO - Found data for 2025-11
+2026-02-07 14:29:16,417 - INFO - Found 11 available months for 2025
+2026-02-07 14:29:17,207 - ERROR - Failed to download yellow_tripdata_2025-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-02.parquet
+2026-02-07 14:29:17,227 - ERROR - Failed to download yellow_tripdata_2025-01.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet
+2026-02-07 14:29:17,228 - ERROR - Failed to download yellow_tripdata_2025-03.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-03.parquet
+2026-02-07 14:29:18,055 - ERROR - Failed to download yellow_tripdata_2025-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-04.parquet
+2026-02-07 14:29:18,056 - ERROR - Failed to download yellow_tripdata_2025-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-06.parquet
+2026-02-07 14:29:18,057 - ERROR - Failed to download yellow_tripdata_2025-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-05.parquet
+2026-02-07 14:29:18,908 - ERROR - Failed to download yellow_tripdata_2025-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-08.parquet
+2026-02-07 14:29:18,919 - ERROR - Failed to download yellow_tripdata_2025-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-07.parquet
+2026-02-07 14:29:18,920 - ERROR - Failed to download yellow_tripdata_2025-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-09.parquet
+2026-02-07 14:29:20,017 - ERROR - Failed to download yellow_tripdata_2025-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-11.parquet
+2026-02-07 14:29:20,018 - ERROR - Failed to download yellow_tripdata_2025-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-10.parquet
+2026-02-07 14:29:20,031 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:29:20,032 - INFO - December 2025 missing for yellow - downloading December 2023
+2026-02-07 14:29:20,735 - ERROR - Failed to download yellow_tripdata_2023-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-12.parquet
+2026-02-07 14:29:20,740 - INFO - Valid files: 0, Invalid: 0
+2026-02-07 14:29:20,741 - INFO - 
+==================================================
+2026-02-07 14:29:20,742 - INFO - Scraping green taxi data
+2026-02-07 14:29:20,743 - INFO - ==================================================
+2026-02-07 14:29:20,745 - INFO - Scraping available months for green 2024
+2026-02-07 14:29:21,514 - INFO - Found data for 2024-02
+2026-02-07 14:29:21,514 - INFO - Found data for 2024-04
+2026-02-07 14:29:21,514 - INFO - Found data for 2024-05
+2026-02-07 14:29:21,514 - INFO - Found data for 2024-06
+2026-02-07 14:29:21,514 - INFO - Found data for 2024-07
+2026-02-07 14:29:21,515 - INFO - Found data for 2024-08
+2026-02-07 14:29:21,515 - INFO - Found data for 2024-09
+2026-02-07 14:29:21,515 - INFO - Found data for 2024-10
+2026-02-07 14:29:21,515 - INFO - Found data for 2024-11
+2026-02-07 14:29:21,515 - INFO - Found data for 2024-12
+2026-02-07 14:29:21,517 - INFO - Found 10 available months for 2024
+2026-02-07 14:29:22,346 - ERROR - Failed to download green_tripdata_2024-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-04.parquet
+2026-02-07 14:29:22,347 - ERROR - Failed to download green_tripdata_2024-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-05.parquet
+2026-02-07 14:29:22,360 - ERROR - Failed to download green_tripdata_2024-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-02.parquet
+2026-02-07 14:29:23,182 - ERROR - Failed to download green_tripdata_2024-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-07.parquet
+2026-02-07 14:29:23,183 - ERROR - Failed to download green_tripdata_2024-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-06.parquet
+2026-02-07 14:29:23,185 - ERROR - Failed to download green_tripdata_2024-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-08.parquet
+2026-02-07 14:29:24,042 - ERROR - Failed to download green_tripdata_2024-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-09.parquet
+2026-02-07 14:29:24,050 - ERROR - Failed to download green_tripdata_2024-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-10.parquet
+2026-02-07 14:29:24,052 - ERROR - Failed to download green_tripdata_2024-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-11.parquet
+2026-02-07 14:29:24,774 - ERROR - Failed to download green_tripdata_2024-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-12.parquet
+2026-02-07 14:29:24,779 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:29:24,779 - INFO - Scraping available months for green 2025
+2026-02-07 14:29:25,555 - INFO - Found data for 2025-01
+2026-02-07 14:29:25,555 - INFO - Found data for 2025-02
+2026-02-07 14:29:25,555 - INFO - Found data for 2025-03
+2026-02-07 14:29:25,555 - INFO - Found data for 2025-04
+2026-02-07 14:29:25,556 - INFO - Found data for 2025-05
+2026-02-07 14:29:25,556 - INFO - Found data for 2025-06
+2026-02-07 14:29:25,556 - INFO - Found data for 2025-07
+2026-02-07 14:29:25,557 - INFO - Found data for 2025-08
+2026-02-07 14:29:25,557 - INFO - Found data for 2025-09
+2026-02-07 14:29:25,557 - INFO - Found data for 2025-10
+2026-02-07 14:29:25,558 - INFO - Found data for 2025-11
+2026-02-07 14:29:25,559 - INFO - Found 11 available months for 2025
+2026-02-07 14:29:26,486 - ERROR - Failed to download green_tripdata_2025-01.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-01.parquet
+2026-02-07 14:29:26,487 - ERROR - Failed to download green_tripdata_2025-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-02.parquet
+2026-02-07 14:29:26,500 - ERROR - Failed to download green_tripdata_2025-03.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-03.parquet
+2026-02-07 14:29:27,349 - ERROR - Failed to download green_tripdata_2025-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-06.parquet
+2026-02-07 14:29:27,350 - ERROR - Failed to download green_tripdata_2025-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-04.parquet
+2026-02-07 14:29:27,350 - ERROR - Failed to download green_tripdata_2025-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-05.parquet
+2026-02-07 14:29:28,196 - ERROR - Failed to download green_tripdata_2025-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-08.parquet
+2026-02-07 14:29:28,197 - ERROR - Failed to download green_tripdata_2025-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-07.parquet
+2026-02-07 14:29:28,205 - ERROR - Failed to download green_tripdata_2025-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-09.parquet
+2026-02-07 14:29:29,251 - ERROR - Failed to download green_tripdata_2025-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-10.parquet
+2026-02-07 14:29:29,275 - ERROR - Failed to download green_tripdata_2025-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-11.parquet
+2026-02-07 14:29:29,284 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:29:29,285 - INFO - December 2025 missing for green - downloading December 2023
+2026-02-07 14:29:30,165 - ERROR - Failed to download green_tripdata_2023-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2023-12.parquet
+2026-02-07 14:29:30,170 - INFO - Valid files: 0, Invalid: 0
+2026-02-07 14:29:30,171 - INFO - 
+==================================================
+2026-02-07 14:29:30,171 - INFO - SCRAPING SUMMARY
+2026-02-07 14:29:30,172 - INFO - ==================================================
+2026-02-07 14:29:30,173 - INFO - 
+Yellow Taxis:
+2026-02-07 14:29:30,189 - INFO -   Dec 2025 missing: Yes
+2026-02-07 14:29:30,189 - INFO -   Valid files: 0
+2026-02-07 14:29:30,189 - INFO -   Invalid files: 0
+2026-02-07 14:29:30,190 - INFO - 
+Green Taxis:
+2026-02-07 14:29:30,198 - INFO -   Dec 2025 missing: Yes
+2026-02-07 14:29:30,198 - INFO -   Valid files: 0
+2026-02-07 14:29:30,198 - INFO -   Invalid files: 0
+2026-02-07 14:29:30,199 - INFO - Skipping yellow 2024-01 - already exists
+2026-02-07 14:29:30,200 - INFO - Skipping yellow 2024-02 - already exists
+2026-02-07 14:29:30,200 - INFO - Skipping yellow 2024-03 - already exists
+2026-02-07 14:29:30,201 - INFO - Skipping yellow 2024-04 - already exists
+2026-02-07 14:29:30,201 - INFO - Skipping yellow 2024-05 - already exists
+2026-02-07 14:29:30,201 - INFO - Skipping yellow 2024-06 - already exists
+2026-02-07 14:29:30,202 - INFO - Skipping yellow 2024-07 - already exists
+2026-02-07 14:29:30,202 - INFO - Skipping yellow 2024-08 - already exists
+2026-02-07 14:29:30,203 - INFO - Skipping yellow 2024-09 - already exists
+2026-02-07 14:29:30,203 - INFO - Skipping yellow 2024-10 - already exists
+2026-02-07 14:29:30,203 - INFO - Skipping yellow 2024-11 - already exists
+2026-02-07 14:29:30,203 - INFO - Skipping yellow 2024-12 - already exists
+2026-02-07 14:29:30,204 - INFO - Skipping yellow 2025-01 - already exists
+2026-02-07 14:29:30,204 - INFO - Skipping yellow 2025-02 - already exists
+2026-02-07 14:29:30,204 - INFO - Skipping yellow 2025-03 - already exists
+2026-02-07 14:29:30,205 - INFO - Skipping yellow 2025-04 - already exists
+2026-02-07 14:29:30,205 - INFO - Skipping yellow 2025-05 - already exists
+2026-02-07 14:29:30,205 - INFO - Skipping yellow 2025-06 - already exists
+2026-02-07 14:29:30,206 - INFO - Skipping yellow 2025-07 - already exists
+2026-02-07 14:29:30,206 - INFO - Skipping yellow 2025-08 - already exists
+2026-02-07 14:29:30,207 - INFO - Skipping yellow 2025-09 - already exists
+2026-02-07 14:29:30,207 - INFO - Skipping yellow 2025-10 - already exists
+2026-02-07 14:29:30,207 - INFO - Skipping yellow 2025-11 - already exists
+2026-02-07 14:29:30,207 - INFO - Imputing December 2025 for yellow
+2026-02-07 14:29:30,208 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2023-12.parquet
+2026-02-07 14:29:30,208 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2024-12.parquet
+2026-02-07 14:29:30,208 - ERROR - Missing imputation data
+2026-02-07 14:29:30,209 - INFO - Skipping green 2024-01 - already exists
+2026-02-07 14:29:30,209 - INFO - Skipping green 2024-02 - already exists
+2026-02-07 14:29:30,209 - INFO - Skipping green 2024-03 - already exists
+2026-02-07 14:29:30,210 - INFO - Skipping green 2024-04 - already exists
+2026-02-07 14:29:30,210 - INFO - Skipping green 2024-05 - already exists
+2026-02-07 14:29:30,211 - INFO - Skipping green 2024-06 - already exists
+2026-02-07 14:29:30,211 - INFO - Skipping green 2024-07 - already exists
+2026-02-07 14:29:30,211 - INFO - Skipping green 2024-08 - already exists
+2026-02-07 14:29:30,212 - INFO - Skipping green 2024-09 - already exists
+2026-02-07 14:29:30,212 - INFO - Skipping green 2024-10 - already exists
+2026-02-07 14:29:30,213 - INFO - Skipping green 2024-11 - already exists
+2026-02-07 14:29:30,213 - INFO - Skipping green 2024-12 - already exists
+2026-02-07 14:29:30,214 - INFO - Skipping green 2025-01 - already exists
+2026-02-07 14:29:30,214 - INFO - Skipping green 2025-02 - already exists
+2026-02-07 14:29:30,214 - INFO - Skipping green 2025-03 - already exists
+2026-02-07 14:29:30,214 - INFO - Skipping green 2025-04 - already exists
+2026-02-07 14:29:30,215 - INFO - Skipping green 2025-05 - already exists
+2026-02-07 14:29:30,215 - INFO - Skipping green 2025-06 - already exists
+2026-02-07 14:29:30,215 - INFO - Skipping green 2025-07 - already exists
+2026-02-07 14:29:30,215 - INFO - Skipping green 2025-08 - already exists
+2026-02-07 14:29:30,216 - INFO - Skipping green 2025-09 - already exists
+2026-02-07 14:29:30,216 - INFO - Skipping green 2025-10 - already exists
+2026-02-07 14:29:30,216 - INFO - Skipping green 2025-11 - already exists
+2026-02-07 14:29:30,216 - INFO - Imputing December 2025 for green
+2026-02-07 14:29:30,217 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_tripdata_2023-12.parquet
+2026-02-07 14:29:30,217 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_tripdata_2024-12.parquet
+2026-02-07 14:29:30,217 - ERROR - Missing imputation data
+2026-02-07 14:29:30,218 - INFO - Analyzing traffic flow for 2025
+2026-02-07 14:29:30,487 - INFO - Analyzing traffic flow for 2024
+2026-02-07 14:29:44,687 - INFO - Starting TLC data scraping...
+2026-02-07 14:29:44,688 - INFO - 
+==================================================
+2026-02-07 14:29:44,688 - INFO - Scraping yellow taxi data
+2026-02-07 14:29:44,688 - INFO - ==================================================
+2026-02-07 14:29:44,688 - INFO - Scraping available months for yellow 2024
+2026-02-07 14:29:45,619 - INFO - Found data for 2024-04
+2026-02-07 14:29:45,619 - INFO - Found data for 2024-05
+2026-02-07 14:29:45,619 - INFO - Found data for 2024-06
+2026-02-07 14:29:45,619 - INFO - Found data for 2024-07
+2026-02-07 14:29:45,620 - INFO - Found data for 2024-08
+2026-02-07 14:29:45,620 - INFO - Found data for 2024-09
+2026-02-07 14:29:45,620 - INFO - Found data for 2024-10
+2026-02-07 14:29:45,620 - INFO - Found data for 2024-11
+2026-02-07 14:29:45,620 - INFO - Found data for 2024-12
+2026-02-07 14:29:45,622 - INFO - Found 9 available months for 2024
+2026-02-07 14:29:46,456 - ERROR - Failed to download yellow_tripdata_2024-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-04.parquet
+2026-02-07 14:29:46,458 - ERROR - Failed to download yellow_tripdata_2024-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-05.parquet
+2026-02-07 14:29:46,459 - ERROR - Failed to download yellow_tripdata_2024-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-06.parquet
+2026-02-07 14:29:47,322 - ERROR - Failed to download yellow_tripdata_2024-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-09.parquet
+2026-02-07 14:29:47,323 - ERROR - Failed to download yellow_tripdata_2024-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-07.parquet
+2026-02-07 14:29:47,323 - ERROR - Failed to download yellow_tripdata_2024-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-08.parquet
+2026-02-07 14:29:48,248 - ERROR - Failed to download yellow_tripdata_2024-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-12.parquet
+2026-02-07 14:29:48,250 - ERROR - Failed to download yellow_tripdata_2024-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-10.parquet
+2026-02-07 14:29:48,271 - ERROR - Failed to download yellow_tripdata_2024-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-11.parquet
+2026-02-07 14:29:48,279 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:29:48,280 - INFO - Scraping available months for yellow 2025
+2026-02-07 14:29:49,234 - INFO - Found data for 2025-01
+2026-02-07 14:29:49,234 - INFO - Found data for 2025-02
+2026-02-07 14:29:49,235 - INFO - Found data for 2025-03
+2026-02-07 14:29:49,235 - INFO - Found data for 2025-04
+2026-02-07 14:29:49,235 - INFO - Found data for 2025-05
+2026-02-07 14:29:49,235 - INFO - Found data for 2025-06
+2026-02-07 14:29:49,235 - INFO - Found data for 2025-07
+2026-02-07 14:29:49,235 - INFO - Found data for 2025-08
+2026-02-07 14:29:49,235 - INFO - Found data for 2025-09
+2026-02-07 14:29:49,236 - INFO - Found data for 2025-10
+2026-02-07 14:29:49,236 - INFO - Found data for 2025-11
+2026-02-07 14:29:49,238 - INFO - Found 11 available months for 2025
+2026-02-07 14:29:50,053 - ERROR - Failed to download yellow_tripdata_2025-03.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-03.parquet
+2026-02-07 14:29:50,054 - ERROR - Failed to download yellow_tripdata_2025-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-02.parquet
+2026-02-07 14:29:50,055 - ERROR - Failed to download yellow_tripdata_2025-01.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet
+2026-02-07 14:29:50,919 - ERROR - Failed to download yellow_tripdata_2025-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-05.parquet
+2026-02-07 14:29:50,942 - ERROR - Failed to download yellow_tripdata_2025-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-06.parquet
+2026-02-07 14:29:50,944 - ERROR - Failed to download yellow_tripdata_2025-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-04.parquet
+2026-02-07 14:29:51,749 - ERROR - Failed to download yellow_tripdata_2025-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-08.parquet
+2026-02-07 14:29:51,750 - ERROR - Failed to download yellow_tripdata_2025-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-07.parquet
+2026-02-07 14:29:51,763 - ERROR - Failed to download yellow_tripdata_2025-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-09.parquet
+2026-02-07 14:29:52,548 - ERROR - Failed to download yellow_tripdata_2025-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-10.parquet
+2026-02-07 14:29:52,549 - ERROR - Failed to download yellow_tripdata_2025-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-11.parquet
+2026-02-07 14:29:52,562 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:29:52,562 - INFO - December 2025 missing for yellow - downloading December 2023
+2026-02-07 14:29:53,325 - ERROR - Failed to download yellow_tripdata_2023-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-12.parquet
+2026-02-07 14:29:53,329 - INFO - Valid files: 0, Invalid: 0
+2026-02-07 14:29:53,330 - INFO - 
+==================================================
+2026-02-07 14:29:53,331 - INFO - Scraping green taxi data
+2026-02-07 14:29:53,331 - INFO - ==================================================
+2026-02-07 14:29:53,332 - INFO - Scraping available months for green 2024
+2026-02-07 14:29:54,195 - INFO - Found data for 2024-02
+2026-02-07 14:29:54,195 - INFO - Found data for 2024-04
+2026-02-07 14:29:54,196 - INFO - Found data for 2024-05
+2026-02-07 14:29:54,196 - INFO - Found data for 2024-06
+2026-02-07 14:29:54,196 - INFO - Found data for 2024-07
+2026-02-07 14:29:54,196 - INFO - Found data for 2024-08
+2026-02-07 14:29:54,197 - INFO - Found data for 2024-09
+2026-02-07 14:29:54,197 - INFO - Found data for 2024-10
+2026-02-07 14:29:54,197 - INFO - Found data for 2024-11
+2026-02-07 14:29:54,197 - INFO - Found data for 2024-12
+2026-02-07 14:29:54,199 - INFO - Found 10 available months for 2024
+2026-02-07 14:29:55,024 - ERROR - Failed to download green_tripdata_2024-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-05.parquet
+2026-02-07 14:29:55,027 - ERROR - Failed to download green_tripdata_2024-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-04.parquet
+2026-02-07 14:29:55,028 - ERROR - Failed to download green_tripdata_2024-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-02.parquet
+2026-02-07 14:29:55,879 - ERROR - Failed to download green_tripdata_2024-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-06.parquet
+2026-02-07 14:29:55,881 - ERROR - Failed to download green_tripdata_2024-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-08.parquet
+2026-02-07 14:29:55,882 - ERROR - Failed to download green_tripdata_2024-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-07.parquet
+2026-02-07 14:29:56,749 - ERROR - Failed to download green_tripdata_2024-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-10.parquet
+2026-02-07 14:29:56,751 - ERROR - Failed to download green_tripdata_2024-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-11.parquet
+2026-02-07 14:29:56,753 - ERROR - Failed to download green_tripdata_2024-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-09.parquet
+2026-02-07 14:29:57,487 - ERROR - Failed to download green_tripdata_2024-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-12.parquet
+2026-02-07 14:29:57,496 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:29:57,497 - INFO - Scraping available months for green 2025
+2026-02-07 14:29:58,301 - INFO - Found data for 2025-01
+2026-02-07 14:29:58,301 - INFO - Found data for 2025-02
+2026-02-07 14:29:58,302 - INFO - Found data for 2025-03
+2026-02-07 14:29:58,302 - INFO - Found data for 2025-04
+2026-02-07 14:29:58,302 - INFO - Found data for 2025-05
+2026-02-07 14:29:58,302 - INFO - Found data for 2025-06
+2026-02-07 14:29:58,302 - INFO - Found data for 2025-07
+2026-02-07 14:29:58,303 - INFO - Found data for 2025-08
+2026-02-07 14:29:58,303 - INFO - Found data for 2025-09
+2026-02-07 14:29:58,303 - INFO - Found data for 2025-10
+2026-02-07 14:29:58,303 - INFO - Found data for 2025-11
+2026-02-07 14:29:58,305 - INFO - Found 11 available months for 2025
+2026-02-07 14:29:59,105 - ERROR - Failed to download green_tripdata_2025-03.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-03.parquet
+2026-02-07 14:29:59,113 - ERROR - Failed to download green_tripdata_2025-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-02.parquet
+2026-02-07 14:29:59,114 - ERROR - Failed to download green_tripdata_2025-01.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-01.parquet
+2026-02-07 14:29:59,930 - ERROR - Failed to download green_tripdata_2025-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-04.parquet
+2026-02-07 14:29:59,932 - ERROR - Failed to download green_tripdata_2025-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-05.parquet
+2026-02-07 14:29:59,943 - ERROR - Failed to download green_tripdata_2025-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-06.parquet
+2026-02-07 14:30:01,147 - ERROR - Failed to download green_tripdata_2025-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-09.parquet
+2026-02-07 14:30:01,160 - ERROR - Failed to download green_tripdata_2025-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-08.parquet
+2026-02-07 14:30:01,162 - ERROR - Failed to download green_tripdata_2025-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-07.parquet
+2026-02-07 14:30:02,239 - ERROR - Failed to download green_tripdata_2025-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-10.parquet
+2026-02-07 14:30:02,262 - ERROR - Failed to download green_tripdata_2025-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-11.parquet
+2026-02-07 14:30:02,274 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:30:02,275 - INFO - December 2025 missing for green - downloading December 2023
+2026-02-07 14:30:03,067 - ERROR - Failed to download green_tripdata_2023-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2023-12.parquet
+2026-02-07 14:30:03,072 - INFO - Valid files: 0, Invalid: 0
+2026-02-07 14:30:03,073 - INFO - 
+==================================================
+2026-02-07 14:30:03,074 - INFO - SCRAPING SUMMARY
+2026-02-07 14:30:03,074 - INFO - ==================================================
+2026-02-07 14:30:03,075 - INFO - 
+Yellow Taxis:
+2026-02-07 14:30:03,095 - INFO -   Dec 2025 missing: Yes
+2026-02-07 14:30:03,097 - INFO -   Valid files: 0
+2026-02-07 14:30:03,098 - INFO -   Invalid files: 0
+2026-02-07 14:30:03,099 - INFO - 
+Green Taxis:
+2026-02-07 14:30:03,114 - INFO -   Dec 2025 missing: Yes
+2026-02-07 14:30:03,114 - INFO -   Valid files: 0
+2026-02-07 14:30:03,115 - INFO -   Invalid files: 0
+2026-02-07 14:30:03,117 - INFO - Skipping yellow 2024-01 - already exists
+2026-02-07 14:30:03,118 - INFO - Skipping yellow 2024-02 - already exists
+2026-02-07 14:30:03,119 - INFO - Skipping yellow 2024-03 - already exists
+2026-02-07 14:30:03,119 - INFO - Skipping yellow 2024-04 - already exists
+2026-02-07 14:30:03,120 - INFO - Skipping yellow 2024-05 - already exists
+2026-02-07 14:30:03,121 - INFO - Skipping yellow 2024-06 - already exists
+2026-02-07 14:30:03,122 - INFO - Skipping yellow 2024-07 - already exists
+2026-02-07 14:30:03,122 - INFO - Skipping yellow 2024-08 - already exists
+2026-02-07 14:30:03,123 - INFO - Skipping yellow 2024-09 - already exists
+2026-02-07 14:30:03,124 - INFO - Skipping yellow 2024-10 - already exists
+2026-02-07 14:30:03,124 - INFO - Skipping yellow 2024-11 - already exists
+2026-02-07 14:30:03,125 - INFO - Skipping yellow 2024-12 - already exists
+2026-02-07 14:30:03,126 - INFO - Skipping yellow 2025-01 - already exists
+2026-02-07 14:30:03,127 - INFO - Skipping yellow 2025-02 - already exists
+2026-02-07 14:30:03,127 - INFO - Skipping yellow 2025-03 - already exists
+2026-02-07 14:30:03,128 - INFO - Skipping yellow 2025-04 - already exists
+2026-02-07 14:30:03,129 - INFO - Skipping yellow 2025-05 - already exists
+2026-02-07 14:30:03,130 - INFO - Skipping yellow 2025-06 - already exists
+2026-02-07 14:30:03,130 - INFO - Skipping yellow 2025-07 - already exists
+2026-02-07 14:30:03,131 - INFO - Skipping yellow 2025-08 - already exists
+2026-02-07 14:30:03,132 - INFO - Skipping yellow 2025-09 - already exists
+2026-02-07 14:30:03,133 - INFO - Skipping yellow 2025-10 - already exists
+2026-02-07 14:30:03,134 - INFO - Skipping yellow 2025-11 - already exists
+2026-02-07 14:30:03,134 - INFO - Imputing December 2025 for yellow
+2026-02-07 14:30:03,135 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2023-12.parquet
+2026-02-07 14:30:03,136 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\yellow\yellow_tripdata_2024-12.parquet
+2026-02-07 14:30:03,136 - ERROR - Missing imputation data
+2026-02-07 14:30:03,137 - INFO - Skipping green 2024-01 - already exists
+2026-02-07 14:30:03,138 - INFO - Skipping green 2024-02 - already exists
+2026-02-07 14:30:03,138 - INFO - Skipping green 2024-03 - already exists
+2026-02-07 14:30:03,139 - INFO - Skipping green 2024-04 - already exists
+2026-02-07 14:30:03,140 - INFO - Skipping green 2024-05 - already exists
+2026-02-07 14:30:03,140 - INFO - Skipping green 2024-06 - already exists
+2026-02-07 14:30:03,141 - INFO - Skipping green 2024-07 - already exists
+2026-02-07 14:30:03,142 - INFO - Skipping green 2024-08 - already exists
+2026-02-07 14:30:03,143 - INFO - Skipping green 2024-09 - already exists
+2026-02-07 14:30:03,143 - INFO - Skipping green 2024-10 - already exists
+2026-02-07 14:30:03,144 - INFO - Skipping green 2024-11 - already exists
+2026-02-07 14:30:03,145 - INFO - Skipping green 2024-12 - already exists
+2026-02-07 14:30:03,146 - INFO - Skipping green 2025-01 - already exists
+2026-02-07 14:30:03,146 - INFO - Skipping green 2025-02 - already exists
+2026-02-07 14:30:03,147 - INFO - Skipping green 2025-03 - already exists
+2026-02-07 14:30:03,148 - INFO - Skipping green 2025-04 - already exists
+2026-02-07 14:30:03,148 - INFO - Skipping green 2025-05 - already exists
+2026-02-07 14:30:03,149 - INFO - Skipping green 2025-06 - already exists
+2026-02-07 14:30:03,149 - INFO - Skipping green 2025-07 - already exists
+2026-02-07 14:30:03,150 - INFO - Skipping green 2025-08 - already exists
+2026-02-07 14:30:03,151 - INFO - Skipping green 2025-09 - already exists
+2026-02-07 14:30:03,151 - INFO - Skipping green 2025-10 - already exists
+2026-02-07 14:30:03,152 - INFO - Skipping green 2025-11 - already exists
+2026-02-07 14:30:03,152 - INFO - Imputing December 2025 for green
+2026-02-07 14:30:03,153 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_tripdata_2023-12.parquet
+2026-02-07 14:30:03,153 - WARNING - File not found: C:\Users\ASAD TECH\Desktop\Assignment1\data\raw\green\green_tripdata_2024-12.parquet
+2026-02-07 14:30:03,153 - ERROR - Missing imputation data
+2026-02-07 14:30:03,155 - INFO - Analyzing traffic flow for 2025
+2026-02-07 14:30:03,811 - INFO - Analyzing traffic flow for 2024
+2026-02-07 14:30:27,022 - INFO - Starting TLC data scraping...
+2026-02-07 14:30:27,023 - INFO - 
+==================================================
+2026-02-07 14:30:27,023 - INFO - Scraping yellow taxi data
+2026-02-07 14:30:27,023 - INFO - ==================================================
+2026-02-07 14:30:27,023 - INFO - Scraping available months for yellow 2024
+2026-02-07 14:30:27,912 - INFO - Found data for 2024-04
+2026-02-07 14:30:27,912 - INFO - Found data for 2024-05
+2026-02-07 14:30:27,913 - INFO - Found data for 2024-06
+2026-02-07 14:30:27,913 - INFO - Found data for 2024-07
+2026-02-07 14:30:27,913 - INFO - Found data for 2024-08
+2026-02-07 14:30:27,913 - INFO - Found data for 2024-09
+2026-02-07 14:30:27,914 - INFO - Found data for 2024-10
+2026-02-07 14:30:27,914 - INFO - Found data for 2024-11
+2026-02-07 14:30:27,914 - INFO - Found data for 2024-12
+2026-02-07 14:30:27,916 - INFO - Found 9 available months for 2024
+2026-02-07 14:30:28,716 - ERROR - Failed to download yellow_tripdata_2024-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-04.parquet
+2026-02-07 14:30:28,717 - ERROR - Failed to download yellow_tripdata_2024-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-05.parquet
+2026-02-07 14:30:28,729 - ERROR - Failed to download yellow_tripdata_2024-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-06.parquet
+2026-02-07 14:30:29,535 - ERROR - Failed to download yellow_tripdata_2024-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-08.parquet
+2026-02-07 14:30:29,537 - ERROR - Failed to download yellow_tripdata_2024-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-09.parquet
+2026-02-07 14:30:29,538 - ERROR - Failed to download yellow_tripdata_2024-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-07.parquet
+2026-02-07 14:30:30,414 - ERROR - Failed to download yellow_tripdata_2024-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-10.parquet
+2026-02-07 14:30:30,430 - ERROR - Failed to download yellow_tripdata_2024-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-11.parquet
+2026-02-07 14:30:30,431 - ERROR - Failed to download yellow_tripdata_2024-12.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-12.parquet
+2026-02-07 14:30:30,438 - INFO - Download complete: 0.0% success rate
+2026-02-07 14:30:30,438 - INFO - Scraping available months for yellow 2025
+2026-02-07 14:30:31,231 - INFO - Found data for 2025-01
+2026-02-07 14:30:31,232 - INFO - Found data for 2025-02
+2026-02-07 14:30:31,232 - INFO - Found data for 2025-03
+2026-02-07 14:30:31,232 - INFO - Found data for 2025-04
+2026-02-07 14:30:31,232 - INFO - Found data for 2025-05
+2026-02-07 14:30:31,233 - INFO - Found data for 2025-06
+2026-02-07 14:30:31,233 - INFO - Found data for 2025-07
+2026-02-07 14:30:31,233 - INFO - Found data for 2025-08
+2026-02-07 14:30:31,234 - INFO - Found data for 2025-09
+2026-02-07 14:30:31,234 - INFO - Found data for 2025-10
+2026-02-07 14:30:31,234 - INFO - Found data for 2025-11
+2026-02-07 14:30:31,236 - INFO - Found 11 available months for 2025
+2026-02-07 14:30:32,047 - ERROR - Failed to download yellow_tripdata_2025-01.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet
+2026-02-07 14:30:32,059 - ERROR - Failed to download yellow_tripdata_2025-02.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-02.parquet
+2026-02-07 14:30:32,061 - ERROR - Failed to download yellow_tripdata_2025-03.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-03.parquet
+2026-02-07 14:30:32,867 - ERROR - Failed to download yellow_tripdata_2025-05.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-05.parquet
+2026-02-07 14:30:32,868 - ERROR - Failed to download yellow_tripdata_2025-06.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-06.parquet
+2026-02-07 14:30:32,869 - ERROR - Failed to download yellow_tripdata_2025-04.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-04.parquet
+2026-02-07 14:30:33,713 - ERROR - Failed to download yellow_tripdata_2025-09.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-09.parquet
+2026-02-07 14:30:33,732 - ERROR - Failed to download yellow_tripdata_2025-07.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-07.parquet
+2026-02-07 14:30:33,733 - ERROR - Failed to download yellow_tripdata_2025-08.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-08.parquet
+2026-02-07 14:30:34,486 - ERROR - Failed to download yellow_tripdata_2025-11.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-11.parquet
+2026-02-07 14:30:34,488 - ERROR - Failed to download yellow_tripdata_2025-10.parquet: 403 Client Error: Forbidden for url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-10.parquet
